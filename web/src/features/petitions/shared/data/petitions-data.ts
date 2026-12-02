@@ -2,12 +2,68 @@
  * 【自動生成】手で編集しないでください。
  * 生成コマンド: pnpm --filter @mirai-gikai/seed tagawa:scrape-petitions
  * 出典: 田川市議会「請願・陳情」 https://www.joho.tagawa.fukuoka.jp/list00713.html
- * 44件（請願 9・陳情 35）
+ * 46件（請願 11・陳情 35）
  */
 
 import type { PetitionRecord } from "@mirai-gikai/shared/council/types";
 
 export const PETITIONS: readonly PetitionRecord[] = [
+  {
+    id: "seigan-kiji0038564-5",
+    kind: "seigan",
+    number: 5,
+    title: "旧弓削田中学校売却処分に関する請願",
+    documentUrl:
+      "https://www.joho.tagawa.fukuoka.jp/kiji0038564/3_8564_57034_up_z34klavx.pdf",
+    introducers: [
+      {
+        name: "梶原 みつ子",
+        familyName: "梶原",
+      },
+    ],
+    submittedDate: "2026-12-01",
+    committees: ["総務文教委員会"],
+    decidedDate: null,
+    status: "pending",
+    result: null,
+    measure: null,
+    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0038564/index.html",
+    sourceTitle: "請願・陳情の審査状況と審査結果（令和5年5月～）",
+  },
+  {
+    id: "seigan-kiji0038564-4",
+    kind: "seigan",
+    number: 4,
+    title: "旧弓削田中学校の売却手続きの中止等を求める請願",
+    documentUrl:
+      "https://www.joho.tagawa.fukuoka.jp/kiji0038564/3_8564_57033_up_s6dgynlj.pdf",
+    introducers: [
+      {
+        name: "今村 寿人",
+        familyName: "今村",
+      },
+      {
+        name: "佐々木 博",
+        familyName: "佐々木",
+      },
+      {
+        name: "田守 健治",
+        familyName: "田守",
+      },
+      {
+        name: "山野 義人",
+        familyName: "山野",
+      },
+    ],
+    submittedDate: "2026-12-01",
+    committees: ["総務文教委員会"],
+    decidedDate: null,
+    status: "pending",
+    result: null,
+    measure: null,
+    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0038564/index.html",
+    sourceTitle: "請願・陳情の審査状況と審査結果（令和5年5月～）",
+  },
   {
     id: "chinjo-kiji0038564-4",
     kind: "chinjo",
@@ -23,7 +79,7 @@ export const PETITIONS: readonly PetitionRecord[] = [
     result: "採択",
     measure: "執行部送付",
     sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0038564/index.html",
-    sourceTitle: "審査状況と審査結果（令和5年5月～）",
+    sourceTitle: "請願・陳情の審査状況と審査結果（令和5年5月～）",
   },
   {
     id: "chinjo-kiji0038564-3",
@@ -35,12 +91,12 @@ export const PETITIONS: readonly PetitionRecord[] = [
     introducers: [],
     submittedDate: "2026-09-07",
     committees: ["総務文教委員会"],
-    decidedDate: "2026-10-08",
+    decidedDate: "2026-12-01",
     status: "continued",
     result: "継続審査",
     measure: null,
     sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0038564/index.html",
-    sourceTitle: "審査状況と審査結果（令和5年5月～）",
+    sourceTitle: "請願・陳情の審査状況と審査結果（令和5年5月～）",
   },
   {
     id: "seigan-kiji0038564-3",
@@ -61,12 +117,12 @@ export const PETITIONS: readonly PetitionRecord[] = [
     ],
     submittedDate: "2026-03-04",
     committees: ["建設経済委員会"],
-    decidedDate: "2026-10-08",
-    status: "continued",
-    result: "継続審査",
-    measure: null,
+    decidedDate: "2026-12-01",
+    status: "adopted",
+    result: "採択",
+    measure: "執行部送付",
     sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0038564/index.html",
-    sourceTitle: "審査状況と審査結果（令和5年5月～）",
+    sourceTitle: "請願・陳情の審査状況と審査結果（令和5年5月～）",
   },
   {
     id: "seigan-kiji0038564-2",
@@ -92,7 +148,7 @@ export const PETITIONS: readonly PetitionRecord[] = [
     result: "採択",
     measure: "執行部送付",
     sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0038564/index.html",
-    sourceTitle: "審査状況と審査結果（令和5年5月～）",
+    sourceTitle: "請願・陳情の審査状況と審査結果（令和5年5月～）",
   },
   {
     id: "chinjo-kiji0038564-2",
@@ -109,7 +165,7 @@ export const PETITIONS: readonly PetitionRecord[] = [
     result: "項目1: 不採択、項目2: 採択",
     measure: "執行部送付",
     sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0038564/index.html",
-    sourceTitle: "審査状況と審査結果（令和5年5月～）",
+    sourceTitle: "請願・陳情の審査状況と審査結果（令和5年5月～）",
   },
   {
     id: "seigan-kiji0038564-1",
@@ -159,7 +215,7 @@ export const PETITIONS: readonly PetitionRecord[] = [
     result: "取り下げ",
     measure: null,
     sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0038564/index.html",
-    sourceTitle: "審査状況と審査結果（令和5年5月～）",
+    sourceTitle: "請願・陳情の審査状況と審査結果（令和5年5月～）",
   },
   {
     id: "chinjo-kiji0038564-1",
@@ -177,7 +233,7 @@ export const PETITIONS: readonly PetitionRecord[] = [
     result: "採択",
     measure: "意見書提出",
     sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0038564/index.html",
-    sourceTitle: "審査状況と審査結果（令和5年5月～）",
+    sourceTitle: "請願・陳情の審査状況と審査結果（令和5年5月～）",
   },
   {
     id: "chinjo-kiji0037317-6",

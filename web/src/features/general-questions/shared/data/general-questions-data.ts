@@ -2,12 +2,907 @@
  * 【自動生成】手で編集しないでください。
  * 生成コマンド: pnpm --filter @mirai-gikai/seed tagawa:scrape-questions
  * 出典: 田川市議会「一般質問一覧」 https://www.joho.tagawa.fukuoka.jp/list00706.html と各会期の通告書PDF（PDFが無い会期は情報開示請求で交付を受けた通告書）、公式YouTubeチャンネル
- * 353件（35会期）
+ * 358件（35会期）
  */
 
 import type { GeneralQuestionRecord } from "@mirai-gikai/shared/council/types";
 
 export const GENERAL_QUESTIONS: readonly GeneralQuestionRecord[] = [
+  {
+    id: "r8-8-teirei-1",
+    sessionKey: "r8-8-teirei",
+    sessionName: "令和8年（第8回）12月定例会",
+    questionDate: "2026-12-03",
+    dayIndex: 1,
+    order: 1,
+    memberName: "榊原 大祐",
+    familyName: "榊原",
+    faction: "シン・タガワ",
+    isRepresentative: true,
+    items: [
+      "選挙における電子投票の導入について",
+      "市営住宅の空き家対策と有効活用について",
+      "市庁舎の建て替えについて",
+    ],
+    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji00312119/index.html",
+    pdfUrl:
+      "https://www.joho.tagawa.fukuoka.jp/kiji00312119/3_12119_57085_up_2vjvp513.pdf",
+    format: "一問一答",
+    outline: [
+      {
+        title: "選挙における電子投票の導入について",
+        points: [
+          {
+            text: "電子投票制度について問う。",
+            subPoints: [],
+          },
+          {
+            text: "電子投票導入によるメリットについて問う。",
+            subPoints: [],
+          },
+          {
+            text: "電子投票導入に向けての課題について問う。",
+            subPoints: [],
+          },
+          {
+            text: "福岡県における電子投票の動向を踏まえた、本市の対応方針について問う。",
+            subPoints: [],
+          },
+          {
+            text: "電子投票導入に向けた今後の検討について問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "市営住宅の空き家対策と有効活用について",
+        points: [
+          {
+            text: "市営住宅における空き家の現状と発生原因について問う。",
+            subPoints: [],
+          },
+          {
+            text: "空き家解消及び入居率向上に向けた取組について問う。",
+            subPoints: [],
+          },
+          {
+            text: "1世帯で複数住宅を利用するなど、新たな市営住宅の活用方法について問う。",
+            subPoints: [],
+          },
+          {
+            text: "市営住宅の有効活用に向けた入居条件・制度の見直しについて問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "市庁舎の建て替えについて",
+        points: [
+          {
+            text: "新庁舎建設準備室を廃止した経緯について問う。",
+            subPoints: [],
+          },
+          {
+            text: "新庁舎の建て替え事業の見直しについて問う。",
+            subPoints: [],
+          },
+          {
+            text: "新庁舎の建て替えに向けたスケジュールと市長の考えについて問う。",
+            subPoints: [],
+          },
+        ],
+      },
+    ],
+    videoUrl: null,
+  },
+  {
+    id: "r8-8-teirei-2",
+    sessionKey: "r8-8-teirei",
+    sessionName: "令和8年（第8回）12月定例会",
+    questionDate: "2026-12-03",
+    dayIndex: 1,
+    order: 2,
+    memberName: "髙瀬 冨士夫",
+    familyName: "髙瀬",
+    faction: "清友会",
+    isRepresentative: true,
+    items: ["街路樹等の維持管理について"],
+    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji00312119/index.html",
+    pdfUrl:
+      "https://www.joho.tagawa.fukuoka.jp/kiji00312119/3_12119_57085_up_2vjvp513.pdf",
+    format: "一括質問",
+    outline: [
+      {
+        title: "街路樹等の維持管理について",
+        points: [
+          {
+            text: "街路樹に関する市民からの苦情や要望（街路樹の成長に起因する歩道の隆起等を含む）の件数について問う。",
+            subPoints: [],
+          },
+          {
+            text: "直近5か年の街路樹の維持管理費（補修工事、剪定、消毒、道路清掃等に係る経費）について問う。",
+            subPoints: [],
+          },
+        ],
+      },
+    ],
+    videoUrl: null,
+  },
+  {
+    id: "r8-8-teirei-3",
+    sessionKey: "r8-8-teirei",
+    sessionName: "令和8年（第8回）12月定例会",
+    questionDate: "2026-12-03",
+    dayIndex: 1,
+    order: 3,
+    memberName: "世羅 翔二郎",
+    familyName: "世羅",
+    faction: "翔誠クラブ",
+    isRepresentative: true,
+    items: [
+      "市民の声を市政に生かす仕組みについて",
+      "子どもの学びと成長を支える教育施策について",
+    ],
+    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji00312119/index.html",
+    pdfUrl:
+      "https://www.joho.tagawa.fukuoka.jp/kiji00312119/3_12119_57085_up_2vjvp513.pdf",
+    format: "一問一答",
+    outline: [
+      {
+        title: "市民の声を市政に生かす仕組みについて",
+        points: [
+          {
+            text: "ブロードリスニングについて問う。",
+            subPoints: [],
+          },
+          {
+            text: "ブロードリスニングを実施した結果、見えてきた暮らしの課題について問う。あわせて、対応の優先順位の決め方、市政への反映及び対応の進捗を市民に伝える方法について問う。",
+            subPoints: [],
+          },
+          {
+            text: "ブロードリスニングを実施した結果、市民から物価高騰による暮らしの負担軽減に関する意見・要望が寄せられているか、本市は現在どのように対応しているかを問う。あわせて、市民の声を今後の負担軽減策にどう生かすかを問う。",
+            subPoints: [],
+          },
+          {
+            text: "ブロードリスニングを通じて小中学生から意見・要望が寄せられているのか問う。あわせて、寄せられた意見への対応及び対応の状況を子どもたちに伝える方法について問う。",
+            subPoints: [],
+          },
+          {
+            text: "地域のにぎわいづくりの一環として、市内でのイベント開催を要望する市民の意見が多く寄せられている。本市主催のイベントを開催したり、地域団体等が主催するイベントへの支援を強化したりすべきと考える。本市の見解を問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "子どもの学びと成長を支える教育施策について",
+        points: [
+          {
+            text: "市長が「一丁目一番地」と掲げる教育・子育て施策について問う。",
+            subPoints: [
+              "教育・子育て施策に対する市長の考えを問う。",
+              "スポーツ・文化体験における現在の主な取組と今後の重点施策について問う。",
+              "スポーツ・文化体験を行うことにより、子どもの成長を支える上で、どのような効果を期待しているのかを問う。",
+            ],
+          },
+          {
+            text: "発達障害や発達特性により学習や学校生活に困難のある児童生徒について、学校が困りごとをどのように把握しているか問う。あわせて、診断の有無にかかわらず相談できる体制及び一人ひとりに応じた支援について問う。",
+            subPoints: [],
+          },
+          {
+            text: "いじめの未然防止及び早期発見に向けた取組、児童生徒や保護者が相談できる体制、相談後の初動対応並びに学校・教育委員会・市長部局の連携と報告体制について問う。あわせて、いじめを受けた児童生徒への継続的な支援について問う。",
+            subPoints: [],
+          },
+        ],
+      },
+    ],
+    videoUrl: null,
+  },
+  {
+    id: "r8-8-teirei-4",
+    sessionKey: "r8-8-teirei",
+    sessionName: "令和8年（第8回）12月定例会",
+    questionDate: "2026-12-03",
+    dayIndex: 1,
+    order: 4,
+    memberName: "小林 義憲",
+    familyName: "小林",
+    faction: "社民・市民クラブ",
+    isRepresentative: true,
+    items: [
+      "市長公約の早期実現に向けた令和8年度予算の執行凍結について",
+      "平成筑豊鉄道の存続に向けた本市の取組と方針について",
+    ],
+    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji00312119/index.html",
+    pdfUrl:
+      "https://www.joho.tagawa.fukuoka.jp/kiji00312119/3_12119_57085_up_2vjvp513.pdf",
+    format: "一問一答",
+    outline: [
+      {
+        title: "市長公約の早期実現に向けた令和8年度予算の執行凍結について",
+        points: [
+          {
+            text: "予算執行を凍結した目的・理由と判断基準について問う。",
+            subPoints: [],
+          },
+          {
+            text: "凍結対象となった6事業について問う。",
+            subPoints: [],
+          },
+          {
+            text: "市長公約と予算の関係について問う。",
+            subPoints: [],
+          },
+          {
+            text: "議会への説明と市民への情報公開について問う。",
+            subPoints: [],
+          },
+          {
+            text: "凍結した事業の今後の取扱いについて問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "平成筑豊鉄道の存続に向けた本市の取組と方針について",
+        points: [
+          {
+            text: "浦野市長就任後の方針について問う。",
+            subPoints: [],
+          },
+          {
+            text: "国への要望活動の成果と今後の交渉について問う。",
+            subPoints: [],
+          },
+          {
+            text: "鉄道存続に向けた運営方針の検討について問う。",
+            subPoints: [],
+          },
+          {
+            text: "市民・利用者の声と沿線自治体との連携について問う。",
+            subPoints: [],
+          },
+          {
+            text: "存続に向けた具体的な行動計画について問う。",
+            subPoints: [],
+          },
+        ],
+      },
+    ],
+    videoUrl: null,
+  },
+  {
+    id: "r8-8-teirei-5",
+    sessionKey: "r8-8-teirei",
+    sessionName: "令和8年（第8回）12月定例会",
+    questionDate: "2026-12-03",
+    dayIndex: 1,
+    order: 5,
+    memberName: "梶原 みつ子",
+    familyName: "梶原",
+    faction: "新政会",
+    isRepresentative: true,
+    items: [
+      "子どもの安全見守り支援について",
+      "田川市市民球場の環境整備について",
+      "旧弓削田中学校の処分について",
+    ],
+    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji00312119/index.html",
+    pdfUrl:
+      "https://www.joho.tagawa.fukuoka.jp/kiji00312119/3_12119_57085_up_2vjvp513.pdf",
+    format: "一問一答",
+    outline: [
+      {
+        title: "子どもの安全見守り支援について",
+        points: [
+          {
+            text: "子どもの見守りサービスを実施している自治体がある。先進的な事例について問う。",
+            subPoints: [],
+          },
+          {
+            text: "学校や地域における子どもの安全と保護者の安心のため、本市においても子どもの見守りサービスを提供するべきと考える。本市の見解を問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "田川市市民球場の環境整備について",
+        points: [
+          {
+            text: "田川市市民球場の利用状況について問う。",
+            subPoints: [],
+          },
+          {
+            text: "田川市市民球場における維持管理上の問題について問う。",
+            subPoints: [],
+          },
+          {
+            text: "スコアーボード改修に必要な概算経費について問う。",
+            subPoints: [],
+          },
+          {
+            text: "田川市市民球場の環境整備の方針について問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "旧弓削田中学校の処分について",
+        points: [
+          {
+            text: "これまでの経緯について問う。",
+            subPoints: [],
+          },
+          {
+            text: "今後のスケジュールについて問う。",
+            subPoints: [],
+          },
+          {
+            text: "旧弓削田中学校の処分及び今後の活用については、地域住民の理解を得ることが重要であると考える。本市の見解を問う。",
+            subPoints: [],
+          },
+        ],
+      },
+    ],
+    videoUrl: null,
+  },
+  {
+    id: "r8-8-teirei-6",
+    sessionKey: "r8-8-teirei",
+    sessionName: "令和8年（第8回）12月定例会",
+    questionDate: "2026-12-04",
+    dayIndex: 2,
+    order: 6,
+    memberName: "今村 寿人",
+    familyName: "今村",
+    faction: "孔志会",
+    isRepresentative: true,
+    items: [
+      "公共施設等総合管理計画について",
+      "社会福祉協議会について",
+      "旧弓削田中学校の処分について",
+    ],
+    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji00312119/index.html",
+    pdfUrl:
+      "https://www.joho.tagawa.fukuoka.jp/kiji00312119/3_12119_57085_up_2vjvp513.pdf",
+    format: "一問一答",
+    outline: [
+      {
+        title: "公共施設等総合管理計画について",
+        points: [
+          {
+            text: "公共施設等の老朽化の状況や、今後の人口や財政状況等の見通しを踏まえ、本市の公共施設等を今後どのように管理していくのか問う。",
+            subPoints: [],
+          },
+          {
+            text: "市庁舎の建替えに係る基本方針を問う。",
+            subPoints: [],
+          },
+          {
+            text: "総合体育館の維持管理における課題について問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "社会福祉協議会について",
+        points: [
+          {
+            text: "社会福祉協議会の法的根拠や設置目的について問う。",
+            subPoints: [],
+          },
+          {
+            text: "本市において社会福祉協議会が果たす役割について問う。",
+            subPoints: [],
+          },
+          {
+            text: "社会福祉協議会との連携・支援について、更に強化すべきと考える。本市の見解を問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "旧弓削田中学校の処分について",
+        points: [
+          {
+            text: "現時点における地域住民との合意形成について、本市の認識を問う。",
+            subPoints: [],
+          },
+          {
+            text: "今後の方向性について問う。",
+            subPoints: [],
+          },
+        ],
+      },
+    ],
+    videoUrl: null,
+  },
+  {
+    id: "r8-8-teirei-7",
+    sessionKey: "r8-8-teirei",
+    sessionName: "令和8年（第8回）12月定例会",
+    questionDate: "2026-12-04",
+    dayIndex: 2,
+    order: 7,
+    memberName: "佐藤 俊一",
+    familyName: "佐藤",
+    faction: "日本共産党市会議員団",
+    isRepresentative: true,
+    items: [
+      "小中学校における保護者負担の軽減について",
+      "田川バイオマス火力発電所の設置に関する諸問題について",
+      "情報管理の在り方について",
+    ],
+    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji00312119/index.html",
+    pdfUrl:
+      "https://www.joho.tagawa.fukuoka.jp/kiji00312119/3_12119_57085_up_2vjvp513.pdf",
+    format: "一問一答",
+    outline: [
+      {
+        title: "小中学校における保護者負担の軽減について",
+        points: [
+          {
+            text: "これまで保護者負担で購入していた教材を学校備品として整備することで負担軽減をはかった事例がある。本市においても、小中学校の教材に係る保護者負担を軽減すべきと考える。見解を問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "田川バイオマス火力発電所の設置に関する諸問題について",
+        points: [
+          {
+            text: "本市は2021年8月4日、農山漁村再生可能エネルギー法に基づく基本計画を策定し、事業者は、糒地区に木質バイオマス発電所等の設置を目指している。これまでの諸問題の解決状況や、進捗状況について問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "情報管理の在り方について",
+        points: [
+          {
+            text: "今年に入って、企業等へのサイバー攻撃が激しさを増しており、大規模な情報漏えいが立て続けに起きている。本市及び指定管理者における基本方針や情報管理体制、情報漏えい防止に係る取組について問う。",
+            subPoints: [],
+          },
+        ],
+      },
+    ],
+    videoUrl: null,
+  },
+  {
+    id: "r8-8-teirei-8",
+    sessionKey: "r8-8-teirei",
+    sessionName: "令和8年（第8回）12月定例会",
+    questionDate: "2026-12-04",
+    dayIndex: 2,
+    order: 8,
+    memberName: "永松 広宣",
+    familyName: "永松",
+    faction: "公明党",
+    isRepresentative: true,
+    items: [
+      "移動スーパーについて",
+      "外国人の方と市民の皆さまが互いに安心して暮らすための受け皿づくりについて",
+      "予約型デマンド交通の導入について",
+    ],
+    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji00312119/index.html",
+    pdfUrl:
+      "https://www.joho.tagawa.fukuoka.jp/kiji00312119/3_12119_57085_up_2vjvp513.pdf",
+    format: "一問一答",
+    outline: [
+      {
+        title: "移動スーパーについて",
+        points: [
+          {
+            text: "令和3年度実証事業の課題の検証と今回の運行計画への反映について問う。",
+            subPoints: [],
+          },
+          {
+            text: "停車場所・停車時間（自宅近くでの停車の可否を含む）、運行日時と巡回頻度、品ぞろえ・事前注文、価格設定など運行内容について問う。",
+            subPoints: [],
+          },
+          {
+            text: "周知を含め、福祉関係者と連携して買物に困っている方を事業者につなぐ仕組みと見守り体制、運営費補助終了後の事業継続について問う。",
+            subPoints: [],
+          },
+          {
+            text: "令和10年度の市内全域拡大に向けた、市民の生活改善につながる成果指標の設定と運行内容の見直しについて問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title:
+          "外国人の方と市民の皆さまが互いに安心して暮らすための受け皿づくりについて",
+        points: [
+          {
+            text: "外国人の方の暮らしに関わる苦情・相談の件数と担当課について問う。",
+            subPoints: [],
+          },
+          {
+            text: "一元的な相談窓口の設置、関係機関による協議の場の設置と役割分担、警察と連携した交通安全教室の開催について問う。",
+            subPoints: [],
+          },
+          {
+            text: "共生社会における地域の安全安心を守ることを目的とする条例の制定について問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "予約型デマンド交通の導入について",
+        points: [
+          {
+            text: "香春町「かわらくバス」の仕組み、本市の費用負担及び田川市地域公共交通計画の目標（デマンド交通1件）との関係について問う。",
+            subPoints: [],
+          },
+          {
+            text: "高齢の方などの通院・買物をコミュニティバスだけで支えられているかについて問う。",
+            subPoints: [],
+          },
+          {
+            text: "タクシー会社委託によるデマンド交通1台の試験運行に係る、1年目から3年目以降までの市負担の試算について問う。",
+            subPoints: [],
+          },
+          {
+            text: "本市の交通の現状に対する認識と目指す姿、並びに今年度中のタクシー事業者との協議の場の設置、試算結果の議会への報告及び来年度の1台による実証実験について市長に問う。",
+            subPoints: [],
+          },
+        ],
+      },
+    ],
+    videoUrl: null,
+  },
+  {
+    id: "r8-8-teirei-9",
+    sessionKey: "r8-8-teirei",
+    sessionName: "令和8年（第8回）12月定例会",
+    questionDate: "2026-12-04",
+    dayIndex: 2,
+    order: 9,
+    memberName: "村吉 勇介",
+    familyName: "村吉",
+    faction: null,
+    isRepresentative: false,
+    items: [
+      "教育施策について",
+      "動物愛護について",
+      "災害時における家庭動物の取扱いについて",
+    ],
+    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji00312119/index.html",
+    pdfUrl:
+      "https://www.joho.tagawa.fukuoka.jp/kiji00312119/3_12119_57085_up_2vjvp513.pdf",
+    format: "一問一答",
+    outline: [
+      {
+        title: "教育施策について",
+        points: [
+          {
+            text: "教育施策における目的や目標を問う。",
+            subPoints: [],
+          },
+          {
+            text: "社会教育の重要性について見解を問う。",
+            subPoints: [],
+          },
+          {
+            text: "前年度まで実施されていた地域リーダー育成事業「飛翔塾」をやめた理由を問う。",
+            subPoints: [],
+          },
+          {
+            text: "地域リーダー育成事業、若しくはそれに代わるような社会教育の取組を行うべきと考える。見解を問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "動物愛護について",
+        points: [
+          {
+            text: "飼い主のいない猫の不妊去勢手術費用補助事業の詳細と現状を問う。",
+            subPoints: [],
+          },
+          {
+            text: "地域猫活動に対する認識を問う。",
+            subPoints: [],
+          },
+          {
+            text: "不妊去勢手術費用補助事業だけではなく、今後は地域猫活動等も田川市が率先していくことが必要と考える。見解を問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "災害時における家庭動物の取扱いについて",
+        points: [
+          {
+            text: "田川市地域防災計画における家庭動物の取扱いについて問う。",
+            subPoints: [],
+          },
+          {
+            text: "飼い主と家庭動物が安心安全に同居避難できるよう防災計画を早急に改訂する必要があると考える。見解を問う。",
+            subPoints: [],
+          },
+        ],
+      },
+    ],
+    videoUrl: null,
+  },
+  {
+    id: "r8-8-teirei-10",
+    sessionKey: "r8-8-teirei",
+    sessionName: "令和8年（第8回）12月定例会",
+    questionDate: "2026-12-04",
+    dayIndex: 2,
+    order: 10,
+    memberName: "香月 隆一",
+    familyName: "香月",
+    faction: null,
+    isRepresentative: false,
+    items: ["学校の働き方改革について"],
+    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji00312119/index.html",
+    pdfUrl:
+      "https://www.joho.tagawa.fukuoka.jp/kiji00312119/3_12119_57085_up_2vjvp513.pdf",
+    format: "一問一答",
+    outline: [
+      {
+        title: "学校の働き方改革について",
+        points: [
+          {
+            text: "「田川市立学校の教育職員に関する業務量管理・健康確保措置実施計画」の計画趣旨、時間外在校時間等の現状について問う。",
+            subPoints: [],
+          },
+          {
+            text: "「田川市立学校の教育職員に関する業務量管理・健康確保措置実施計画」の目標、実施する業務量管理・健康確保措置の内容について問う。",
+            subPoints: [],
+          },
+          {
+            text: "「田川市立学校の教育職員に関する業務量管理・健康確保措置実施計画」の関連する取組、今後のフォローアップについて問う。",
+            subPoints: [],
+          },
+        ],
+      },
+    ],
+    videoUrl: null,
+  },
+  {
+    id: "r8-8-teirei-11",
+    sessionKey: "r8-8-teirei",
+    sessionName: "令和8年（第8回）12月定例会",
+    questionDate: "2026-12-07",
+    dayIndex: 3,
+    order: 11,
+    memberName: "石松 和幸",
+    familyName: "石松",
+    faction: null,
+    isRepresentative: false,
+    items: [
+      "平成筑豊鉄道の路線バス転換への課題について",
+      "コミュニティバスの土曜日運行の拡大について",
+      "学校給食相当費補助金交付事業について",
+    ],
+    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji00312119/index.html",
+    pdfUrl:
+      "https://www.joho.tagawa.fukuoka.jp/kiji00312119/3_12119_57085_up_2vjvp513.pdf",
+    format: "一問一答",
+    outline: [
+      {
+        title: "平成筑豊鉄道の路線バス転換への課題について",
+        points: [
+          {
+            text: "路線バス転換に伴う本市の財政負担と持続可能性について問う。",
+            subPoints: [],
+          },
+          {
+            text: "路線バスの運行本数、利便性確保及び輸送力の検証について問う。",
+            subPoints: [],
+          },
+          {
+            text: "既存の地域公共交通ネットワークの再構築について問う。",
+            subPoints: [],
+          },
+          {
+            text: "運行事業者の確保とバス運転手不足への対応について問う。",
+            subPoints: [],
+          },
+          {
+            text: "廃線跡地の維持管理や利活用について問う。また、利活用に当たっては、地域住民の合意形成が必要と考える。見解を問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "コミュニティバスの土曜日運行の拡大について",
+        points: [
+          {
+            text: "令和8年8月から実施している「まちなか循環線」の土曜日試験運行の中間的な検証について問う。",
+            subPoints: [],
+          },
+          {
+            text: "「まちなか循環線」以外の路線における土曜日運行の必要性について問う。",
+            subPoints: [],
+          },
+          {
+            text: "「まちなか循環線」の土曜日の本格運行や全路線への拡大に向けた判断基準について問う。また、今後のスケジュールについて問う。",
+            subPoints: [],
+          },
+          {
+            text: "本格運行に向けたバス運転手の確保と運行経費の財源対策について問う。",
+            subPoints: [],
+          },
+          {
+            text: "デマンド交通などの導入による補完策についても検討すべきと考える。見解を問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "学校給食相当費補助金交付事業について",
+        points: [
+          {
+            text: "本事業の執行を凍結した判断基準と理由について、市長に問う。",
+            subPoints: [],
+          },
+          {
+            text: "本事業は、教育委員会が事業化したものであるが、執行凍結に当たり、教育委員会内でどのような議論を行ったのか問う。",
+            subPoints: [],
+          },
+          {
+            text: "本事業は、児童生徒の状況に関わらず公平に子育て世帯の支援を行うことを目的としている。本事業を実施しないことになれば、同じ市民でありながら児童生徒の通う学校の違いや不登校などの事情により、子育て支援に不公平が生じることになる。このことについて、市長の見解を問う。",
+            subPoints: [],
+          },
+          {
+            text: "本事業の予算が市議会で可決されたことを知って期待している市民への対応について問う。",
+            subPoints: [],
+          },
+          {
+            text: "今後のスケジュールと検討方針について、市長に問う。",
+            subPoints: [],
+          },
+        ],
+      },
+    ],
+    videoUrl: null,
+  },
+  {
+    id: "r8-8-teirei-12",
+    sessionKey: "r8-8-teirei",
+    sessionName: "令和8年（第8回）12月定例会",
+    questionDate: "2026-12-07",
+    dayIndex: 3,
+    order: 12,
+    memberName: "柿田 孝子",
+    familyName: "柿田",
+    faction: null,
+    isRepresentative: false,
+    items: [
+      "田川市立小学校・中学校における教育について",
+      "田川市個別避難計画について",
+    ],
+    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji00312119/index.html",
+    pdfUrl:
+      "https://www.joho.tagawa.fukuoka.jp/kiji00312119/3_12119_57085_up_2vjvp513.pdf",
+    format: "一問一答",
+    outline: [
+      {
+        title: "田川市立小学校・中学校における教育について",
+        points: [
+          {
+            text: "小中学校における不登校の現状と課題について問う。",
+            subPoints: [],
+          },
+          {
+            text: "不登校の現状と課題を踏まえた、今後の不登校施策について問う。",
+            subPoints: [],
+          },
+          {
+            text: "少人数学級の推進について市の考えを問う。",
+            subPoints: [],
+          },
+          {
+            text: "学びの多様化学校の設置について問う。",
+            subPoints: [],
+          },
+          {
+            text: "指定避難所である小学校体育館のエアコン設置について問う。",
+            subPoints: [],
+          },
+        ],
+      },
+      {
+        title: "田川市個別避難計画について",
+        points: [
+          {
+            text: "避難行動要支援者制度における個別避難計画作成の進捗状況について問う。",
+            subPoints: [],
+          },
+          {
+            text: "今後、計画作成をどのように進めていくのか問う。",
+            subPoints: [],
+          },
+        ],
+      },
+    ],
+    videoUrl: null,
+  },
+  {
+    id: "r8-8-teirei-13",
+    sessionKey: "r8-8-teirei",
+    sessionName: "令和8年（第8回）12月定例会",
+    questionDate: "2026-12-07",
+    dayIndex: 3,
+    order: 13,
+    memberName: "山野 義人",
+    familyName: "山野",
+    faction: null,
+    isRepresentative: false,
+    items: [
+      "市営住宅の今後の展望と柔軟な運用について",
+      "新教育長体制における「教育改革」と不登校対策・教員配置の展望について",
+    ],
+    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji00312119/index.html",
+    pdfUrl:
+      "https://www.joho.tagawa.fukuoka.jp/kiji00312119/3_12119_57085_up_2vjvp513.pdf",
+    format: "一問一答",
+    outline: [
+      {
+        title: "市営住宅の今後の展望と柔軟な運用について",
+        points: [
+          {
+            text: "本市の市営住宅の現状と今後の管理・運営方針について",
+            subPoints: [
+              "現在の管理戸数、入居率、空き家の状況及び老朽化の実態について問う。",
+              "今後の建替え、修繕、用途廃止・集約化に向けた整備計画について問う。",
+            ],
+          },
+          {
+            text: "入居者の生活実態に即した柔軟な運用と支援について",
+            subPoints: [
+              "入居者から寄せられる相談の傾向と現在の対応状況について問う。",
+              "高齢化や家族構成の変化等に対応した、今後の制度運用の考え方について問う。",
+            ],
+          },
+          {
+            text: "空き住戸の有効活用について",
+            subPoints: [
+              "子育て世帯や若年世帯の移住・定住促進に向けた活用策について問う。",
+              "災害時の緊急避難先や生活困窮者支援など、福祉的な観点からの活用策について問う。",
+            ],
+          },
+        ],
+      },
+      {
+        title:
+          "新教育長体制における「教育改革」と不登校対策・教員配置の展望について",
+        points: [
+          {
+            text: "新教育長の現場感覚と「教育改革」への決意について",
+            subPoints: [
+              "本市の教育が抱える最大の課題を問う。",
+              "今後どのような視点で改革を進めていく考えか。",
+            ],
+          },
+          {
+            text: "これまでの不登校対策の推移と現状について",
+            subPoints: [
+              "不登校の人数や傾向はどう推移しているか。",
+              "これまで市が実施してきた不登校対策の成果と課題をどう分析しているか。",
+            ],
+          },
+          {
+            text: "市費による教員増員の現状と効果について",
+            subPoints: [
+              "市費を投じて増員した教員等（補助員）の現在の配置状況と現場での役割について問う。",
+              "現場の負担軽減や子どもたちの支援にどのような効果が出ているか。",
+            ],
+          },
+          {
+            text: "新年度予算編成を見据えた今後の展望について新教育長の現場感覚と改革の意欲を来年度当初予算や新たな不登校対策・教員支援へどう反映させていくのか、教育長及び市長の考えを問う。",
+            subPoints: [],
+          },
+        ],
+      },
+    ],
+    videoUrl: null,
+  },
   {
     id: "r8-6-teirei-1",
     sessionKey: "r8-6-teirei",
@@ -20965,481 +21860,6 @@ export const GENERAL_QUESTIONS: readonly GeneralQuestionRecord[] = [
           },
           {
             text: "その他",
-            subPoints: [],
-          },
-        ],
-      },
-    ],
-    outlineSource: "disclosure",
-    videoUrl: null,
-  },
-  {
-    id: "h29-1-teirei-1",
-    sessionKey: "h29-1-teirei",
-    sessionName: "平成29年（第1回）3月定例会",
-    questionDate: "2017-03-02",
-    dayIndex: 1,
-    order: 1,
-    memberName: "植木 康太",
-    familyName: "植木",
-    faction: "リベラル",
-    isRepresentative: true,
-    items: ["公共下水道事業について", "交流人口の増加策について"],
-    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0034666/index.html",
-    pdfUrl: null,
-    format: "一問一答",
-    outline: [
-      {
-        title: "公共下水道事業について",
-        points: [
-          {
-            text: "田川市汚水処理基本構想検討委員会の経緯について問う。",
-            subPoints: [],
-          },
-          {
-            text: "市内6団体からの公共下水道整備の早期着工に関する要望への対応について問う。",
-            subPoints: [],
-          },
-          {
-            text: "市議会公共下水道事業調査特別委員会委員長報告への対応について問う。",
-            subPoints: [],
-          },
-          {
-            text: "市長方針の議会や建設経済委員会への説明について問う。",
-            subPoints: [],
-          },
-          {
-            text: "周辺の公共下水道実施市町村の状況、財政状況など諸条件は田川市と大差ないと考えられるが、田川市で実施できない理由は何か問う。",
-            subPoints: [],
-          },
-          {
-            text: "295ha内を公共下水道と浄化槽で対応する場合の各々40年間の事業費比較について問う。特に浄化槽実施に当たって市の補助金のかさ上げを検討されているみたいだが、その場合市の財政負担は公共下水道一市の負担と大差ないと考えるが、そこをどう考えるか見解を問う。",
-            subPoints: [],
-          },
-        ],
-      },
-      {
-        title: "交流人口の増加策について",
-        points: [
-          {
-            text: "福岡県観光振興条例の趣旨とその詳細並びに市とのかかわりについて問う。",
-            subPoints: [],
-          },
-          {
-            text: "広域観光協会のDMO化について問う。",
-            subPoints: [],
-          },
-          {
-            text: "インバウンド誘致を推進してほしい。見解を問う。",
-            subPoints: [],
-          },
-          {
-            text: "既存の文化・スポーツ施設を活用したまちづくりを推進してほしい。見解を問う。",
-            subPoints: [],
-          },
-          {
-            text: "中央公園内に宿泊施設を建設してはどうか。見解を問う。",
-            subPoints: [],
-          },
-        ],
-      },
-    ],
-    outlineSource: "disclosure",
-    videoUrl: null,
-  },
-  {
-    id: "h29-1-teirei-2",
-    sessionKey: "h29-1-teirei",
-    sessionName: "平成29年（第1回）3月定例会",
-    questionDate: "2017-03-02",
-    dayIndex: 1,
-    order: 2,
-    memberName: "香月 隆一",
-    familyName: "香月",
-    faction: "社民党市議会議員団",
-    isRepresentative: true,
-    items: [
-      "手話言語条例の制定について",
-      "公共交通について",
-      "田川地区中等教育環境整備検討委員会について",
-    ],
-    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0034666/index.html",
-    pdfUrl: null,
-    format: "一問一答",
-    outline: [
-      {
-        title: "手話言語条例の制定について",
-        points: [
-          {
-            text: "聴覚障がい者が、あらゆる場において手話を使用して生活を営み、豊かな文化を享受できる社会を実現するため、手話に関する施策の総合的かつ計画的な推進を図るために手話言語条例を制定すべきと考える。見解を問う。",
-            subPoints: [],
-          },
-        ],
-      },
-      {
-        title: "公共交通について",
-        points: [
-          {
-            text: "本年1月、本市と田川郡7町村の1対1で、定住自立圏形成協定を締結した。これにより、中心市である本市に年間8，500万円程度、田川郡7町村に各1，500万円の特別交付税の交付が見込まれ、田川市郡8市町村で実施してきた事業に加え、奨学金事業の実施や公共交通網の再編などの新たな広域事業が実施されることになった。地域公共交通網の再編に向けた取り組み状況を問う。",
-            subPoints: [],
-          },
-          {
-            text: "本市コミュニティバスの路線や運行回数の充実、学生や高齢者、障がい者の割引などを求める声が多い。これらの施策の検討状況を問う。",
-            subPoints: [],
-          },
-        ],
-      },
-      {
-        title: "田川地区中等教育環境整備検討委員会について",
-        points: [
-          {
-            text: "一昨年8月、田川地区中等教育環境整備検討委員会が開催され、中高一貫校の設置に向けた企画提案書が確認された。①田川市郡による一部事務組合立で設置（通学区域は田川市郡）、②田川市郡と県で設置（中学の通学区域は県全域）、③県立で設置（中学の通学区域は県全域）、④県立大付属として設置（通学区域は県全域）の4案が示され、同企画提案書を県に提出した上で、市町村長等が要望活動を行い、県や県教育委員会との協議に臨むとしていたが、その後の経過について問う。",
-            subPoints: [],
-          },
-          {
-            text: "昨年6月、田川地区中等教育環境整備検討委員会から県教育委員会に対して、「田川科学技術高校の教育内容に、土木に関する科目を加え、土木人材の育成を図ること」との要望書を提出した。その目的とその後の経過を問う。",
-            subPoints: [],
-          },
-        ],
-      },
-    ],
-    outlineSource: "disclosure",
-    videoUrl: null,
-  },
-  {
-    id: "h29-1-teirei-3",
-    sessionKey: "h29-1-teirei",
-    sessionName: "平成29年（第1回）3月定例会",
-    questionDate: "2017-03-02",
-    dayIndex: 1,
-    order: 3,
-    memberName: "村上 卓哉",
-    familyName: "村上",
-    faction: "新風会",
-    isRepresentative: true,
-    items: [
-      "美しい街づくりについて",
-      "交流人口増加に向けた本市の取り組みについて",
-    ],
-    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0034666/index.html",
-    pdfUrl: null,
-    format: "一問一答",
-    outline: [
-      {
-        title: "美しい街づくりについて",
-        points: [
-          {
-            text: "美しい街づくりに係る本市の現状と今後の展望について問う。",
-            subPoints: [],
-          },
-          {
-            text: "5，000人ボランティアに関する進捗状況について、ボランティア組織等の現状及び今後の計画等を問う。",
-            subPoints: [],
-          },
-          {
-            text: "夜間における美しい街づくりをどのように捉えているか。見解及び今後の施策について問う。",
-            subPoints: [],
-          },
-        ],
-      },
-      {
-        title: "交流人口増加に向けた本市の取り組みについて",
-        points: [
-          {
-            text: "スポーツを活用した交流人口の増加施策について、どのように考えているか。見解を問う。",
-            subPoints: [],
-          },
-        ],
-      },
-    ],
-    outlineSource: "disclosure",
-    videoUrl: null,
-  },
-  {
-    id: "h29-1-teirei-4",
-    sessionKey: "h29-1-teirei",
-    sessionName: "平成29年（第1回）3月定例会",
-    questionDate: "2017-03-02",
-    dayIndex: 1,
-    order: 4,
-    memberName: "加藤 秀彦",
-    familyName: "加藤",
-    faction: "公明党市議団",
-    isRepresentative: true,
-    items: ["ワークライフバランスについて", "本市の汚水処理基本構想について"],
-    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0034666/index.html",
-    pdfUrl: null,
-    format: "一問一答",
-    outline: [
-      {
-        title: "ワークライフバランスについて",
-        points: [
-          {
-            text: "本市職員に関する現状及び今後の取り組みについて問う。",
-            subPoints: [],
-          },
-        ],
-      },
-      {
-        title: "本市の汚水処理基本構想について",
-        points: [
-          {
-            text: "本市の汚水処理整備手法の検討結果に係る今後の対応について、進捗状況を問う。",
-            subPoints: [
-              "合併浄化槽による汚水処理整備のさらなる検討について",
-              "下水道施設整備基金について",
-            ],
-          },
-        ],
-      },
-    ],
-    outlineSource: "disclosure",
-    videoUrl: null,
-  },
-  {
-    id: "h29-1-teirei-5",
-    sessionKey: "h29-1-teirei",
-    sessionName: "平成29年（第1回）3月定例会",
-    questionDate: "2017-03-03",
-    dayIndex: 2,
-    order: 5,
-    memberName: "陸田 孝則",
-    familyName: "陸田",
-    faction: "孔志会",
-    isRepresentative: true,
-    items: ["平成29年度市政所信について"],
-    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0034666/index.html",
-    pdfUrl: null,
-    format: "一問一答",
-    outline: [
-      {
-        title: "平成29年度市政所信について",
-        points: [
-          {
-            text: "丸山公園及び成道寺公園以外の公園に係る整備予定等を問う。",
-            subPoints: [],
-          },
-          {
-            text: "市長は、本市のイメージをどのように認識し、今後、どのようなイメージを目標にしているのか、見解を問う。",
-            subPoints: [],
-          },
-          {
-            text: "本市における企業誘致、地場産業の育成、新産業の創出や6次産業化の推進に係る現在までの成果について問う。また、これらの施策に係る将来に向けての長期的・具体的な戦略を問う。",
-            subPoints: [],
-          },
-          {
-            text: "「地域新電力会社」の設立について、過去の例からも見られる「3セク事業」としてのリスク等に関し、これらの不安をどのように払しょくするのか、見解を問う。",
-            subPoints: [],
-          },
-          {
-            text: "中学校再編に関して、実施年度の最終期限をどのように考えているのか、市長、副市長及び教育長の見解を問う。",
-            subPoints: [],
-          },
-          {
-            text: "本市における教育改革とは何か。また、将来に向けて、児童・生徒の「生きる力」をどのように導いていくのかを問う。",
-            subPoints: [],
-          },
-          {
-            text: "例えば、医師や看護師を目指す人などが、将来、本市へ帰ってきて、一定期間を市立病院において勤務するなどの条件で、授業料等を全額給付するような制度の創設について、先進的制度として検討すべきと考えるが、見解を問う。",
-            subPoints: [],
-          },
-          {
-            text: "恒久的な中学校給食の実施方式等について、見解を問う。",
-            subPoints: [],
-          },
-          {
-            text: "小学校における給食調理業務の民間委託に関し、今後の職員配置等について問う。",
-            subPoints: [],
-          },
-          {
-            text: "今後、財政調整基金も減り、本市の財政状況が厳しくなる中、自然災害等の非常事態への対応も考慮しておく必要がある。来年度以降、5年間の財政見通しについて問う。",
-            subPoints: [],
-          },
-        ],
-      },
-    ],
-    outlineSource: "disclosure",
-    videoUrl: null,
-  },
-  {
-    id: "h29-1-teirei-6",
-    sessionKey: "h29-1-teirei",
-    sessionName: "平成29年（第1回）3月定例会",
-    questionDate: "2017-03-03",
-    dayIndex: 2,
-    order: 6,
-    memberName: "佐藤 俊一",
-    familyName: "佐藤",
-    faction: "日本共産党市会議員団",
-    isRepresentative: true,
-    items: [
-      "放課後児童クラブの改善について",
-      "要介護認定者に係る障害者控除認定書の発行について",
-      "認知症対策について",
-      "ごみの減量化・資源化の取り組みについて",
-    ],
-    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0034666/index.html",
-    pdfUrl: null,
-    format: "一問一答",
-    outline: [
-      {
-        title: "放課後児童クラブの改善について",
-        points: [
-          {
-            text: "指導員の処遇改善や放課後児童クラブの利用時間拡大に係る本市の考えを問う。",
-            subPoints: [],
-          },
-          {
-            text: "その他",
-            subPoints: [],
-          },
-        ],
-      },
-      {
-        title: "要介護認定者に係る障害者控除認定書の発行について",
-        points: [
-          {
-            text: "要介護3・4・5の認定を受けた人に対する障害者控除認定書の発行について、以前から質問した、対象者全員への送付に係る進捗状況を問う。",
-            subPoints: [],
-          },
-          {
-            text: "その他",
-            subPoints: [],
-          },
-        ],
-      },
-      {
-        title: "認知症対策について",
-        points: [
-          {
-            text: "神奈川県では、認知症の早期発見・早期診断の推進及び適切な医療・ケアの提供を目的として、かかりつけ医や専門医療機関、介護サービス事業所などが、地域で連携して情報共有するための「よりそいノート」を作成し、2013年4月1日から運用を開始している。本市においても、このような取り組みを行う考えはないか。見解を問う。",
-            subPoints: [],
-          },
-          {
-            text: "その他",
-            subPoints: [],
-          },
-        ],
-      },
-      {
-        title: "ごみの減量化・資源化の取り組みについて",
-        points: [
-          {
-            text: "今後のごみの減量化・資源化に向けた本市の方針を問う。",
-            subPoints: [],
-          },
-          {
-            text: "その他",
-            subPoints: [],
-          },
-        ],
-      },
-    ],
-    outlineSource: "disclosure",
-    videoUrl: null,
-  },
-  {
-    id: "h29-1-teirei-7",
-    sessionKey: "h29-1-teirei",
-    sessionName: "平成29年（第1回）3月定例会",
-    questionDate: "2017-03-03",
-    dayIndex: 2,
-    order: 7,
-    memberName: "石松 和幸",
-    familyName: "石松",
-    faction: null,
-    isRepresentative: false,
-    items: ["教員の多忙化解消について"],
-    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0034666/index.html",
-    pdfUrl: null,
-    format: "一問一答",
-    outline: [
-      {
-        title: "教員の多忙化解消について",
-        points: [
-          {
-            text: "労働時間の適正把握について問う。",
-            subPoints: [
-              "現状の取り組みについて",
-              "「公立の義務教育諸学校等の教育職員の給与等に関する特別措置法」に基づく対応状況について",
-              "勤務時間の割振りに係る現状について",
-              "適正な労働時間に関する県からの通知に係る対応状況について",
-              "時間外勤務の縮減に係る具体的な取り組みについて",
-            ],
-          },
-          {
-            text: "中学校の部活動に係る指導のあり方について問う。",
-            subPoints: ["部活動の指導に係る組織変更、外部顧問の配置について"],
-          },
-          {
-            text: "メンタルヘルス保持の取り組みについて問う。",
-            subPoints: [
-              "労働安全衛生の体制について",
-              "ストレスチェックについて",
-              "相談・面接体制について",
-            ],
-          },
-        ],
-      },
-    ],
-    outlineSource: "disclosure",
-    videoUrl: null,
-  },
-  {
-    id: "h29-1-teirei-8",
-    sessionKey: "h29-1-teirei",
-    sessionName: "平成29年（第1回）3月定例会",
-    questionDate: "2017-03-03",
-    dayIndex: 2,
-    order: 8,
-    memberName: "柿田 孝子",
-    familyName: "柿田",
-    faction: null,
-    isRepresentative: false,
-    items: ["中学校部活動について", "就学援助について", "都市整備について"],
-    sourceUrl: "https://www.joho.tagawa.fukuoka.jp/kiji0034666/index.html",
-    pdfUrl: null,
-    format: "一問一答",
-    outline: [
-      {
-        title: "中学校部活動について",
-        points: [
-          {
-            text: "市内中学校における部活動数及び活動状況等について問う。",
-            subPoints: [],
-          },
-          {
-            text: "部活動に対する教職員の関わりの現状及び課題について問う。",
-            subPoints: [],
-          },
-          {
-            text: "大会等に引率をしていく場合のバス等の導入について問う。",
-            subPoints: [],
-          },
-        ],
-      },
-      {
-        title: "就学援助について",
-        points: [
-          {
-            text: "就学援助における算定方法の見直し及び支出項目の拡充について問う。",
-            subPoints: [],
-          },
-          {
-            text: "就学援助の支給時期を早めるべきである。見解を問う。",
-            subPoints: [],
-          },
-          {
-            text: "入学準備金について、市の取り組み状況を問う。",
-            subPoints: [],
-          },
-        ],
-      },
-      {
-        title: "都市整備について",
-        points: [
-          {
-            text: "日の出町から石炭・歴史博物館下の交差点までにおける道路が整備されようとしているが、今後、同交差点付近（栄町側水路）の整備予定について問う。",
             subPoints: [],
           },
         ],
