@@ -93,7 +93,7 @@ export const GENERAL_QUESTIONS: readonly GeneralQuestionRecord[] = [
         ],
       },
     ],
-    videoUrl: null,
+    videoUrl: "https://www.youtube.com/watch?v=g2gkYtESkEw",
   },
   {
     id: "r8-8-teirei-2",
