@@ -126,7 +126,7 @@ export const GENERAL_QUESTIONS: readonly GeneralQuestionRecord[] = [
         ],
       },
     ],
-    videoUrl: null,
+    videoUrl: "https://www.youtube.com/watch?v=dJhZqSHGPoU",
   },
   {
     id: "r8-8-teirei-3",
@@ -195,7 +195,7 @@ export const GENERAL_QUESTIONS: readonly GeneralQuestionRecord[] = [
         ],
       },
     ],
-    videoUrl: null,
+    videoUrl: "https://www.youtube.com/watch?v=cl6vEaa6iJA",
   },
   {
     id: "r8-8-teirei-4",
@@ -268,7 +268,7 @@ export const GENERAL_QUESTIONS: readonly GeneralQuestionRecord[] = [
         ],
       },
     ],
-    videoUrl: null,
+    videoUrl: "https://www.youtube.com/watch?v=WBNZoC6g0I8",
   },
   {
     id: "r8-8-teirei-5",
@@ -343,7 +343,7 @@ export const GENERAL_QUESTIONS: readonly GeneralQuestionRecord[] = [
         ],
       },
     ],
-    videoUrl: null,
+    videoUrl: "https://www.youtube.com/watch?v=hn5r5J0d-n8",
   },
   {
     id: "r8-8-teirei-6",
