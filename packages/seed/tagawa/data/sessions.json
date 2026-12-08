@@ -9413,5 +9413,126 @@
         ]
       }
     ]
+  },
+  {
+    "key": "r8-8-teirei",
+    "name": "令和8年（第8回）12月定例会",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-18",
+    "sourceUrl": "https://www.joho.tagawa.fukuoka.jp/kiji00312124/index.html",
+    "bills": [
+      {
+        "billNumberLabel": "報告第5号",
+        "title": "市長専決処分の報告並びに承認を求めることについて［専決第9号 令和8年度田川市一般会計補正予算］",
+        "proposer": "mayor",
+        "resultLabel": "承認",
+        "resultSource": "official",
+        "resolvedDate": "2026-12-01",
+        "explanationMaterialUrls": [
+          {
+            "label": "報告第5号",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312124/3_12124_57072_up_aill1lzp.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第65号",
+        "title": "令和8年度田川市一般会計補正予算（人件費分）",
+        "proposer": "mayor",
+        "resultLabel": "原案可決",
+        "resultSource": "official",
+        "resolvedDate": "2026-12-01",
+        "explanationMaterialUrls": [
+          {
+            "label": "議案第65-68,72,73号説明資料",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312124/3_12124_57073_up_n2b0kgvw.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第66号",
+        "title": "令和8年度田川市国民健康保険特別会計補正予算（人件費分）",
+        "proposer": "mayor",
+        "resultLabel": "原案可決",
+        "resultSource": "official",
+        "resolvedDate": "2026-12-01",
+        "explanationMaterialUrls": [
+          {
+            "label": "議案第65-68,72,73号説明資料",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312124/3_12124_57073_up_n2b0kgvw.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第67号",
+        "title": "令和8年度田川市後期高齢者医療特別会計補正予算（人件費分）",
+        "proposer": "mayor",
+        "resultLabel": "原案可決",
+        "resultSource": "official",
+        "resolvedDate": "2026-12-01",
+        "explanationMaterialUrls": [
+          {
+            "label": "議案第65-68,72,73号説明資料",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312124/3_12124_57073_up_n2b0kgvw.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第68号",
+        "title": "令和8年度田川市急患医療特別会計補正予算（人件費分）",
+        "proposer": "mayor",
+        "resultLabel": "原案可決",
+        "resultSource": "official",
+        "resolvedDate": "2026-12-01",
+        "explanationMaterialUrls": [
+          {
+            "label": "議案第65-68,72,73号説明資料",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312124/3_12124_57073_up_n2b0kgvw.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第72号",
+        "title": "田川市職員の給与に関する条例等の一部改正について",
+        "proposer": "mayor",
+        "resultLabel": "原案可決",
+        "resultSource": "official",
+        "resolvedDate": "2026-12-01",
+        "explanationMaterialUrls": [
+          {
+            "label": "議案第65-68,72,73号説明資料",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312124/3_12124_57073_up_n2b0kgvw.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第73号",
+        "title": "田川市議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+        "proposer": "mayor",
+        "resultLabel": "原案可決",
+        "resultSource": "official",
+        "resolvedDate": "2026-12-01",
+        "explanationMaterialUrls": [
+          {
+            "label": "議案第65-68,72,73号説明資料",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312124/3_12124_57073_up_n2b0kgvw.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第5号",
+        "title": "田川市議会会議規則の一部改正について",
+        "proposer": "committee",
+        "resultLabel": "原案可決",
+        "resultSource": "official",
+        "resolvedDate": "2026-12-01",
+        "explanationMaterialUrls": [
+          {
+            "label": "委員会提出議案第5号",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312124/3_12124_57074_up_p10k1uve.pdf"
+          }
+        ]
+      }
+    ]
   }
 ]
