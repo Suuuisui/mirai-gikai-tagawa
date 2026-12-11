@@ -93,7 +93,7 @@ export const GENERAL_QUESTIONS: readonly GeneralQuestionRecord[] = [
         ],
       },
     ],
-    videoUrl: "https://www.youtube.com/watch?v=g2gkYtESkEw",
+    videoUrl: "https://www.youtube.com/watch?v=5XRbSqzueI0",
   },
   {
     id: "r8-8-teirei-2",
@@ -343,7 +343,7 @@ export const GENERAL_QUESTIONS: readonly GeneralQuestionRecord[] = [
         ],
       },
     ],
-    videoUrl: "https://www.youtube.com/watch?v=hn5r5J0d-n8",
+    videoUrl: "https://www.youtube.com/watch?v=vZd08BOb-gU",
   },
   {
     id: "r8-8-teirei-6",
