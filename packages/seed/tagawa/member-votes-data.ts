@@ -12156,4 +12156,404 @@ export const MEMBER_VOTES: Record<string, MemberVotes> = {
       }
     ]
   },
+  "r8-6-teirei:議案第59号:mayor": {
+    "imageUrl": "https://www.joho.tagawa.fukuoka.jp/kiji00311993/3_11993_56253_up_yktgvbx2.png",
+    "sourceUrl": "https://www.joho.tagawa.fukuoka.jp/kiji00311993/index.html",
+    "notes": [
+      "会派名：共産党＝日本共産党市会議員団",
+      "上記以外の案件は、全会一致で可決されました。陸田議員（孔志会）は議長であるため、採決に加わっていません。"
+    ],
+    "entries": [
+      {
+        "name": "榊原",
+        "faction": "シン・タガワ",
+        "vote": "yes"
+      },
+      {
+        "name": "村吉",
+        "faction": "シン・タガワ",
+        "vote": "no"
+      },
+      {
+        "name": "佐藤",
+        "faction": "共産党",
+        "vote": "no"
+      },
+      {
+        "name": "柿田",
+        "faction": "共産党",
+        "vote": "no"
+      },
+      {
+        "name": "山野",
+        "faction": "公明党",
+        "vote": "yes"
+      },
+      {
+        "name": "永松",
+        "faction": "公明党",
+        "vote": "yes"
+      },
+      {
+        "name": "田守",
+        "faction": "清友会",
+        "vote": "yes"
+      },
+      {
+        "name": "髙瀬",
+        "faction": "清友会",
+        "vote": "yes"
+      },
+      {
+        "name": "原田",
+        "faction": "翔誠クラブ",
+        "vote": "yes"
+      },
+      {
+        "name": "世羅",
+        "faction": "翔誠クラブ",
+        "vote": "yes"
+      },
+      {
+        "name": "香月",
+        "faction": "社民・市民クラブ",
+        "vote": "yes"
+      },
+      {
+        "name": "小林",
+        "faction": "社民・市民クラブ",
+        "vote": "yes"
+      },
+      {
+        "name": "石松",
+        "faction": "新政会",
+        "vote": "yes"
+      },
+      {
+        "name": "梶原",
+        "faction": "新政会",
+        "vote": "no"
+      },
+      {
+        "name": "尾﨑",
+        "faction": "清風会",
+        "vote": "yes"
+      },
+      {
+        "name": "佐々木",
+        "faction": "清風会",
+        "vote": "yes"
+      },
+      {
+        "name": "今村",
+        "faction": "孔志会",
+        "vote": "yes"
+      },
+      {
+        "name": "陸田",
+        "faction": "孔志会",
+        "vote": "not_voting"
+      }
+    ]
+  },
+  "r8-6-teirei:認定第1号:mayor": {
+    "imageUrl": "https://www.joho.tagawa.fukuoka.jp/kiji00311993/3_11993_56253_up_yktgvbx2.png",
+    "sourceUrl": "https://www.joho.tagawa.fukuoka.jp/kiji00311993/index.html",
+    "notes": [
+      "会派名：共産党＝日本共産党市会議員団",
+      "上記以外の案件は、全会一致で可決されました。陸田議員（孔志会）は議長であるため、採決に加わっていません。"
+    ],
+    "entries": [
+      {
+        "name": "榊原",
+        "faction": "シン・タガワ",
+        "vote": "no"
+      },
+      {
+        "name": "村吉",
+        "faction": "シン・タガワ",
+        "vote": "no"
+      },
+      {
+        "name": "佐藤",
+        "faction": "共産党",
+        "vote": "no"
+      },
+      {
+        "name": "柿田",
+        "faction": "共産党",
+        "vote": "no"
+      },
+      {
+        "name": "山野",
+        "faction": "公明党",
+        "vote": "no"
+      },
+      {
+        "name": "永松",
+        "faction": "公明党",
+        "vote": "no"
+      },
+      {
+        "name": "田守",
+        "faction": "清友会",
+        "vote": "no"
+      },
+      {
+        "name": "髙瀬",
+        "faction": "清友会",
+        "vote": "no"
+      },
+      {
+        "name": "原田",
+        "faction": "翔誠クラブ",
+        "vote": "no"
+      },
+      {
+        "name": "世羅",
+        "faction": "翔誠クラブ",
+        "vote": "no"
+      },
+      {
+        "name": "香月",
+        "faction": "社民・市民クラブ",
+        "vote": "no"
+      },
+      {
+        "name": "小林",
+        "faction": "社民・市民クラブ",
+        "vote": "no"
+      },
+      {
+        "name": "石松",
+        "faction": "新政会",
+        "vote": "no"
+      },
+      {
+        "name": "梶原",
+        "faction": "新政会",
+        "vote": "no"
+      },
+      {
+        "name": "尾﨑",
+        "faction": "清風会",
+        "vote": "no"
+      },
+      {
+        "name": "佐々木",
+        "faction": "清風会",
+        "vote": "no"
+      },
+      {
+        "name": "今村",
+        "faction": "孔志会",
+        "vote": "no"
+      },
+      {
+        "name": "陸田",
+        "faction": "孔志会",
+        "vote": "not_voting"
+      }
+    ]
+  },
+  "r8-8-teirei:議案第73号:mayor": {
+    "imageUrl": "https://www.joho.tagawa.fukuoka.jp/kiji00312124/3_12124_57077_up_wwx7wp3v.png",
+    "sourceUrl": "https://www.joho.tagawa.fukuoka.jp/kiji00312124/index.html",
+    "notes": [
+      "会派名：共産党＝日本共産党市会議員団、社民・市民＝社民・市民クラブ",
+      "上記以外の案件は、全会一致で可決されました。陸田議員（孔志会）は議長であるため、採決に加わっていません。"
+    ],
+    "entries": [
+      {
+        "name": "榊原",
+        "faction": "シン・タガワ",
+        "vote": "yes"
+      },
+      {
+        "name": "村吉",
+        "faction": "シン・タガワ",
+        "vote": "no"
+      },
+      {
+        "name": "佐藤",
+        "faction": "共産党",
+        "vote": "no"
+      },
+      {
+        "name": "柿田",
+        "faction": "共産党",
+        "vote": "no"
+      },
+      {
+        "name": "山野",
+        "faction": "公明党",
+        "vote": "yes"
+      },
+      {
+        "name": "永松",
+        "faction": "公明党",
+        "vote": "yes"
+      },
+      {
+        "name": "田守",
+        "faction": "清友会",
+        "vote": "yes"
+      },
+      {
+        "name": "髙瀬",
+        "faction": "清友会",
+        "vote": "yes"
+      },
+      {
+        "name": "原田",
+        "faction": "翔誠クラブ",
+        "vote": "absent"
+      },
+      {
+        "name": "世羅",
+        "faction": "翔誠クラブ",
+        "vote": "yes"
+      },
+      {
+        "name": "香月",
+        "faction": "社民・市民",
+        "vote": "yes"
+      },
+      {
+        "name": "小林",
+        "faction": "社民・市民",
+        "vote": "yes"
+      },
+      {
+        "name": "石松",
+        "faction": "新政会",
+        "vote": "yes"
+      },
+      {
+        "name": "梶原",
+        "faction": "新政会",
+        "vote": "no"
+      },
+      {
+        "name": "尾﨑",
+        "faction": "清風会",
+        "vote": "yes"
+      },
+      {
+        "name": "佐々木",
+        "faction": "清風会",
+        "vote": "yes"
+      },
+      {
+        "name": "今村",
+        "faction": "孔志会",
+        "vote": "yes"
+      },
+      {
+        "name": "陸田",
+        "faction": "孔志会",
+        "vote": "not_voting"
+      }
+    ]
+  },
+  "r8-8-teirei:議案第5号:committee": {
+    "imageUrl": "https://www.joho.tagawa.fukuoka.jp/kiji00312124/3_12124_57077_up_wwx7wp3v.png",
+    "sourceUrl": "https://www.joho.tagawa.fukuoka.jp/kiji00312124/index.html",
+    "notes": [
+      "会派名：共産党＝日本共産党市会議員団、社民・市民＝社民・市民クラブ",
+      "上記以外の案件は、全会一致で可決されました。陸田議員（孔志会）は議長であるため、採決に加わっていません。"
+    ],
+    "entries": [
+      {
+        "name": "榊原",
+        "faction": "シン・タガワ",
+        "vote": "yes"
+      },
+      {
+        "name": "村吉",
+        "faction": "シン・タガワ",
+        "vote": "yes"
+      },
+      {
+        "name": "佐藤",
+        "faction": "共産党",
+        "vote": "yes"
+      },
+      {
+        "name": "柿田",
+        "faction": "共産党",
+        "vote": "yes"
+      },
+      {
+        "name": "山野",
+        "faction": "公明党",
+        "vote": "no"
+      },
+      {
+        "name": "永松",
+        "faction": "公明党",
+        "vote": "no"
+      },
+      {
+        "name": "田守",
+        "faction": "清友会",
+        "vote": "no"
+      },
+      {
+        "name": "髙瀬",
+        "faction": "清友会",
+        "vote": "no"
+      },
+      {
+        "name": "原田",
+        "faction": "翔誠クラブ",
+        "vote": "absent"
+      },
+      {
+        "name": "世羅",
+        "faction": "翔誠クラブ",
+        "vote": "yes"
+      },
+      {
+        "name": "香月",
+        "faction": "社民・市民",
+        "vote": "yes"
+      },
+      {
+        "name": "小林",
+        "faction": "社民・市民",
+        "vote": "yes"
+      },
+      {
+        "name": "石松",
+        "faction": "新政会",
+        "vote": "yes"
+      },
+      {
+        "name": "梶原",
+        "faction": "新政会",
+        "vote": "yes"
+      },
+      {
+        "name": "尾﨑",
+        "faction": "清風会",
+        "vote": "no"
+      },
+      {
+        "name": "佐々木",
+        "faction": "清風会",
+        "vote": "no"
+      },
+      {
+        "name": "今村",
+        "faction": "孔志会",
+        "vote": "no"
+      },
+      {
+        "name": "陸田",
+        "faction": "孔志会",
+        "vote": "not_voting"
+      }
+    ]
+  },
 };

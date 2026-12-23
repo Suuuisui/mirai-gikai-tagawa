@@ -16,9 +16,11 @@ import { PreviousSessionSection } from "@/features/bills/server/components/previ
 import { loadHomeData } from "@/features/bills/server/loaders/load-home-data";
 import type { BillWithContent } from "@/features/bills/shared/types";
 import { HomeChatClient } from "@/features/chat/client/components/home-chat-client";
+import { RecentMeetingsSection } from "@/features/committees/server/components/recent-meetings-section";
 import { CurrentDietSession } from "@/features/diet-sessions/client/components/current-diet-session";
 import { getCurrentDietSession } from "@/features/diet-sessions/server/loaders/get-current-diet-session";
 import { countQuestionsForSession } from "@/features/general-questions/server/loaders/get-general-questions";
+import { TopIssuesSection } from "@/features/issues/server/components/top-issues-section";
 import { env } from "@/lib/env";
 import { routes } from "@/lib/routes";
 import { buildOrganizationJsonLd } from "@/lib/seo/organization-json-ld";
@@ -106,8 +108,13 @@ export default async function Home() {
       <JsonLd data={buildOrganizationJsonLd(env.webUrl)} />
       <Hero />
 
+      {/* 議案名を知らなくても読み始められるよう、論点の名前と状況を最初に置く */}
+      <Container className="py-10">
+        <TopIssuesSection />
+      </Container>
+
       {/*
-        ヒーロー直下の2ブロックは「いま関心が高い順」に並べる。
+        続く2ブロックは「いま関心が高い順」に並べる。
         閉会中は市長が代わってからの動きを先に、会期中は開かれている議会を先に出す
       */}
       {currentSession ? (
@@ -131,6 +138,9 @@ export default async function Home() {
               tagLabels={billsByTag.map(({ tag }) => tag.label)}
               hasPreviousSession={previousSessionData != null}
             />
+
+            {/* 会議で話されたことの見出し */}
+            <RecentMeetingsSection />
 
             {/* 注目の議案セクション */}
             <FeaturedBillSection bills={featuredBills} />

@@ -20,6 +20,7 @@ interface CompactBillCardProps {
  */
 export function CompactBillCard({ bill, className }: CompactBillCardProps) {
   const displayTitle = bill.bill_content?.title || bill.name;
+  const summary = bill.bill_content?.summary;
   const dateLabel = getBillDateLabel(bill.status);
 
   return (
@@ -38,6 +39,12 @@ export function CompactBillCard({ bill, className }: CompactBillCardProps) {
               </>
             )}
           </h3>
+          {/* 正式な件名だけでは中身が分からないため、要約の書き出しを添える */}
+          {summary && (
+            <p className="line-clamp-2 text-[13px] leading-[1.7] text-mirai-text-secondary">
+              {summary}
+            </p>
+          )}
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <BillStatusBadge
               status={bill.status}

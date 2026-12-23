@@ -5,11 +5,13 @@ import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { jumpTargetClassName } from "@/components/ui/jump-nav";
 import { TextLink } from "@/components/ui/text-link";
+import { COMMITTEE_SOURCES } from "@/features/committees/shared/utils/committee-source";
 import { MemberLink } from "@/features/members/server/components/member-link";
 import { SourceBadge } from "@/features/sources/shared/components/source-badge";
 import { routes } from "@/lib/routes";
 import { cn } from "@/lib/utils";
 import { questionAnchorId } from "../../shared/utils/group-questions";
+import { answerKey } from "../../shared/utils/question-answers";
 import {
   alignOutlineWithItems,
   resolveMemberPageKey,
@@ -48,6 +50,13 @@ export function QuestionCard({
   const answerRecordId = record.questionDate
     ? context.answerRecordIdByDate.get(record.questionDate)
     : undefined;
+  // 会期まとめの簡易表示では省き、一般質問のページと議員ページで見せる
+  const answers =
+    record.questionDate && (!compact || headingBySession)
+      ? context.answersByKey.get(
+          answerKey(record.questionDate, record.memberName)
+        )
+      : undefined;
   const alignedOutline = compact ? null : alignOutlineWithItems(record);
   const unalignedOutline =
     !compact && !alignedOutline && record.outline ? record.outline : null;
@@ -106,14 +115,37 @@ export function QuestionCard({
             <li key={`${index}-${item}`}>
               <span className="font-medium">{item}</span>
               {outlineItem && outlineItem.points.length > 0 && (
-                <div className="mt-1">
-                  <OutlinePoints points={outlineItem.points} muted />
-                </div>
+                <details className="mt-1">
+                  <summary className="cursor-pointer text-xs text-mirai-text-secondary">
+                    通告書に書かれた要旨（{outlineItem.points.length}点）
+                  </summary>
+                  <div className="mt-1">
+                    <OutlinePoints points={outlineItem.points} muted />
+                  </div>
+                </details>
               )}
             </li>
           );
         })}
       </ol>
+
+      {answers && (
+        <div className="flex flex-col gap-2 rounded-md bg-mirai-surface-key-subtle px-3.5 py-3">
+          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-bold text-primary-accent">
+            質問と市の答え（要約）
+            <SourceBadge
+              kind={COMMITTEE_SOURCES[answers.sourceType].kind}
+              detail={COMMITTEE_SOURCES[answers.sourceType].detail}
+              className="px-1.5 py-0 text-[11px]"
+            />
+          </p>
+          <ul className="flex list-disc flex-col gap-1.5 pl-4 text-sm leading-[1.7] text-mirai-text">
+            {answers.points.map((point) => (
+              <li key={point}>{point}</li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       {/* 要旨の区切りが公式ページの項目と合わないときは、PDFの並びのまま別枠で示す */}
       {unalignedOutline && unalignedPointCount > 0 && (

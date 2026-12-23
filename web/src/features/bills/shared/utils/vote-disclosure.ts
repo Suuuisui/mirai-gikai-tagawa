@@ -10,6 +10,8 @@
  *   市も議員別の賛否を公表していない（賛否は分かれている）
  * - 令和元年12月定例会（r1-5-teirei）は議決結果ページ自体が無く、
  *   議決結果を会議録から補完しているため、賛否表の有無から全会一致とは言えない
+ * - 公式の賛否の表をまだ転記していない会期は、賛否が分かれた可能性があるため
+ *   全会一致と判定しない（LAST_REVIEWED_SESSION）
  * - 否決・継続審議など可決系以外の結果は、全会一致と断定できるだけの
  *   情報が無いため対象外とする
  *
@@ -52,6 +54,66 @@ const SESSIONS_WITHOUT_RESULT_PAGE: ReadonlySet<string> = new Set([
 ]);
 
 /**
+ * 公式の賛否の表を member-votes-data.ts に転記し終えた最後の会期。
+ * 表は閉会後に公開されるため、自動更新で入ったばかりの会期は「賛否データが無い」
+ * だけでは全会一致と言えない（令和8年9月・12月定例会で、賛否が分かれた議案を
+ * 全会一致と表示する誤りがあった）。新しい会期の表を確認して転記したら進める
+ */
+const LAST_REVIEWED_SESSION = { year: 8, number: 7 } as const;
+
+/**
+ * 転記し終えていない会期のうち、公開済みの表で全会一致と確認できた議案の番号。
+ * 令和8年12月定例会は12月1日の議決分だけが公開済み（2026-12-23確認）
+ */
+const REVIEWED_BILLS_IN_NEW_SESSIONS: ReadonlyMap<
+  string,
+  ReadonlySet<string>
+> = new Map([
+  [
+    "r8-8-teirei",
+    new Set([
+      "報告第5号",
+      "議案第65号",
+      "議案第66号",
+      "議案第67号",
+      "議案第68号",
+      "議案第72号",
+    ]),
+  ],
+]);
+
+/**
+ * 公式の注記では全会一致とされるが、中継では起立採決で「賛成多数」と宣告された議案。
+ * どちらが正しいか会議録で確認できるまで、全会一致と断定しない
+ */
+const CONFLICTING_VOTE_BILLS: ReadonlySet<string> = new Set([
+  "r8-6-teirei:議員提出議案第63号",
+  "r8-6-teirei:議員提出議案第64号",
+]);
+
+/** 公式の賛否の表と突き合わせ、全会一致と言える状態の議案か */
+function isVoteTableReviewed(sessionSlug: string, billName: string): boolean {
+  const billNumber = billName.split("　")[0];
+  if (CONFLICTING_VOTE_BILLS.has(`${sessionSlug}:${billNumber}`)) return false;
+
+  const match = /^r(\d+)-(\d+)-/.exec(sessionSlug);
+  // 令和より前の会期は、すべて転記済み
+  if (!match) return true;
+  const year = Number(match[1]);
+  const number = Number(match[2]);
+  if (
+    year < LAST_REVIEWED_SESSION.year ||
+    (year === LAST_REVIEWED_SESSION.year &&
+      number <= LAST_REVIEWED_SESSION.number)
+  ) {
+    return true;
+  }
+  return (
+    REVIEWED_BILLS_IN_NEW_SESSIONS.get(sessionSlug)?.has(billNumber) ?? false
+  );
+}
+
+/**
  * 「全会一致」と判定してよい議決結果。可決系のみを対象とし、
  * 否決系・修正議決・懲罰などの特殊な結果は unknown 扱いにする
  */
@@ -87,6 +149,10 @@ export function resolveVoteDisclosure(input: {
   }
 
   if (SESSIONS_WITHOUT_RESULT_PAGE.has(input.sessionSlug)) {
+    return "unknown";
+  }
+
+  if (!isVoteTableReviewed(input.sessionSlug, input.billName)) {
     return "unknown";
   }
 

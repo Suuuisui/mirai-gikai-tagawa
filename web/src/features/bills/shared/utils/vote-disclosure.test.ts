@@ -102,6 +102,43 @@ describe("resolveVoteDisclosure", () => {
     }
   });
 
+  it("賛否の表をまだ転記していない会期は、可決でも全会一致と断定しない", () => {
+    for (const sessionSlug of ["r8-9-rinji", "r9-1-teirei", "r10-1-teirei"]) {
+      expect(resolveVoteDisclosure(input({ sessionSlug }))).toBe("unknown");
+    }
+    expect(
+      resolveVoteDisclosure(
+        input({
+          sessionSlug: "r8-8-teirei",
+          billName: "議案第73号　田川市議会議員の期末手当について",
+        })
+      )
+    ).toBe("unknown");
+  });
+
+  it("転記中の会期でも、表で確認した議案は全会一致", () => {
+    expect(
+      resolveVoteDisclosure(
+        input({
+          sessionSlug: "r8-8-teirei",
+          billName:
+            "議案第72号　田川市職員の給与に関する条例等の一部改正について",
+        })
+      )
+    ).toBe("unanimous");
+  });
+
+  it("中継で賛成多数と宣告された議案は全会一致と断定しない", () => {
+    expect(
+      resolveVoteDisclosure(
+        input({
+          sessionSlug: "r8-6-teirei",
+          billName: "議員提出議案第63号　意見書の提出について",
+        })
+      )
+    ).toBe("unknown");
+  });
+
   it("会期不明（sessionSlugなし）はunknown", () => {
     expect(resolveVoteDisclosure(input({ sessionSlug: null }))).toBe("unknown");
   });

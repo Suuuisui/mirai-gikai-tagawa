@@ -27,7 +27,7 @@ export function Hero() {
               <span className="inline-block">説明します</span>
             </h1>
             <p className="max-w-[420px] text-sm leading-relaxed text-mirai-text-secondary md:text-base">
-              議案の要点をAIが整理してお届けします。議案の検索、議会ごとのまとめ、AIへの質問ができます。
+              いま話題のことの状況と経緯、議案の要点、議員の質問と市の答えを、AIを使って整理してお届けします。
             </p>
           </div>
         </Container>

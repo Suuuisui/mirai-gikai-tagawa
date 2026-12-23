@@ -9,6 +9,7 @@ import {
   type LucideIcon,
   Menu,
   MessageSquareText,
+  Newspaper,
   ScrollText,
   Search,
   UserCheck,
@@ -35,6 +36,7 @@ type NavLinkItem = {
 
 const NAV_LINKS: NavLinkItem[] = [
   { label: "ホーム", href: routes.home(), icon: Home },
+  { label: "いま話題のこと", href: routes.issues(), icon: Newspaper },
   { label: "議案を検索", href: routes.search(), icon: Search },
   {
     label: "議会ごとのまとめ",

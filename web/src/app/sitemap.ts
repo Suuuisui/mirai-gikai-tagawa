@@ -270,6 +270,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "weekly" as const,
       priority: 0.7,
     },
+    {
+      url: `${baseUrl}${routes.issues()}`,
+      lastModified: latestCommitteeUpdatedAt,
+      changeFrequency: "weekly" as const,
+      priority: 0.8,
+    },
     // 委員会の記録の一覧は、議案ではなく委員会記録の更新に連動させる
     {
       url: `${baseUrl}${routes.committees()}`,

@@ -93,6 +93,13 @@ export const COMMITTEE_PROFILES: Record<string, CommitteeProfile> = {
     description:
       "約30年前に制定された田川市政治倫理条例を、資産公開の基準や審査会の公開など時代に合わせて見直すために令和8年9月に設置された特別委員会です。議員18名全員が委員を務めます。",
   },
+  懲罰特別委員会: {
+    kind: "special",
+    slug: "chobatsu",
+    shortName: "懲罰特別委員会",
+    description:
+      "議員に懲罰を科すかどうかを審査する特別委員会です。令和8年12月18日の本会議で、9人の委員により設置されました。",
+  },
   本会議: {
     kind: "other",
     slug: "honkaigi",

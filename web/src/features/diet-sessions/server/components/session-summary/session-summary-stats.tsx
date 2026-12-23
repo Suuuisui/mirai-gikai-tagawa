@@ -20,8 +20,8 @@ interface SessionSummaryStatsProps {
 }
 
 /**
- * 「数字でみるこの会期」セクション。提出件数・結果内訳・賛否が分かれた
- * 案件数をカード型の統計表示で見せる
+ * 「数字でみるこの会期」セクション。提出件数・結果内訳・議員別の賛否が
+ * 公開された案件数をカード型の統計表示で見せる
  */
 export function SessionSummaryStats({ summary }: SessionSummaryStatsProps) {
   return (
@@ -31,7 +31,7 @@ export function SessionSummaryStats({ summary }: SessionSummaryStatsProps) {
         <StatCard label="提出議案" value={summary.total} />
         <StatCard label="可決・同意・承認・認定など" value={summary.passed} />
         <StatCard label="否決・不認定・不採択" value={summary.rejected} />
-        <StatCard label="賛否が分かれた案件" value={summary.splitCount} />
+        <StatCard label="議員別の賛否を公開" value={summary.splitCount} />
       </div>
       {summary.other > 0 && (
         <p className="text-xs text-mirai-text-muted">

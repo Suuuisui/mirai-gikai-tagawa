@@ -2,6 +2,8 @@ import { JumpNav, type JumpNavEntry } from "@/components/ui/jump-nav";
 
 /** トップページのセクションに付与するアンカーid */
 export const TOP_SECTION_IDS = {
+  issues: "current-issues",
+  recentMeetings: "recent-meetings",
   featured: "featured-bills",
   previousSession: "previous-session",
   about: "about",
@@ -29,6 +31,7 @@ export function SectionJumpNav({
   hasPreviousSession,
 }: SectionJumpNavProps) {
   const entries: JumpNavEntry[] = [
+    { label: "最近の会議", href: `#${TOP_SECTION_IDS.recentMeetings}` },
     { label: "注目の議案", href: `#${TOP_SECTION_IDS.featured}` },
     ...tagLabels.map((label) => ({
       label,

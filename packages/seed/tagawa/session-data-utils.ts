@@ -277,10 +277,10 @@ export function buildDefaultSummary(
   bill: Pick<BillSource, "resultLabel" | "statusNote" | "resolvedDate">
 ): string {
   if (bill.resultLabel) {
-    return `${sessionName}に${proposerLabel}から提出され、${bill.resultLabel}となりました。（議決日: ${bill.resolvedDate}）`;
+    return `${sessionName}に出された${proposerLabel}の議案です。${bill.resultLabel}となりました。（議決日: ${bill.resolvedDate}）`;
   }
   if (bill.statusNote) {
-    return `${sessionName}に${proposerLabel}から提出され、${bill.statusNote}です。`;
+    return `${sessionName}に出された${proposerLabel}の議案です。${bill.statusNote}です。`;
   }
-  return `${sessionName}に${proposerLabel}から提出されました。議決結果は出典ページに記載されていません。`;
+  return `${sessionName}に出された${proposerLabel}の議案です。議決結果は出典ページに記載されていません。`;
 }
