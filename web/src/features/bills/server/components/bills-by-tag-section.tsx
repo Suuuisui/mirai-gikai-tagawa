@@ -5,7 +5,7 @@ import { tagSectionId } from "@/components/top/section-jump-nav";
 import { Button } from "@/components/ui/button";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { routes } from "@/lib/routes";
-import { BillCard } from "../../client/components/bill-list/bill-card";
+import { CompactBillCard } from "../../client/components/bill-list/compact-bill-card";
 import type { BillsByTag } from "../../shared/types";
 
 interface BillsByTagSectionProps {
@@ -34,14 +34,14 @@ export function BillsByTagSection({ billsByTag }: BillsByTagSectionProps) {
           </div>
 
           {/* 議案カード一覧 */}
-          <div className="flex flex-col gap-4">
+          <div className="flex flex-col gap-3">
             {bills.map((bill) => (
               <Link
                 key={bill.id}
                 href={routes.billDetail(bill.id) as Route}
                 aria-label={bill.bill_content?.title || bill.name}
               >
-                <BillCard bill={bill} />
+                <CompactBillCard bill={bill} />
               </Link>
             ))}
           </div>

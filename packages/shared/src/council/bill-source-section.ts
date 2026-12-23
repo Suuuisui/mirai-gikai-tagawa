@@ -61,7 +61,7 @@ const DESCRIPTION_SOURCE_CITATIONS: Record<
   },
   broadcast: {
     bullets: [EXPLANATION_MATERIALS_BULLET, BROADCAST_DESCRIPTION_BULLET],
-    note: "※ 上記の解説は、田川市議会公式サイトが公開する議案説明資料等と、公式YouTubeチャンネルの本会議中継映像（自動字幕）をもとに作成しています。本会議録は本稿執筆時点（2026年9月）で田川市議会 会議録検索システムに未公開のため、発言の細部は中継映像でご確認ください。",
+    note: "※ 上記の解説は、田川市議会公式サイトが公開する議案説明資料等と、公式YouTubeチャンネルの本会議中継映像（自動字幕）をもとに作成しています。本会議の会議録が公開される前に作成したものを含むため、発言の細部は中継映像でご確認ください。",
   },
 };
 

@@ -40,6 +40,7 @@ const STATIC_PATHS = [
   "/attendance",
   "/committees",
   "/questions",
+  "/issues",
   "/petitions",
   "/sources",
   "/archive",

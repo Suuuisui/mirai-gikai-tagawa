@@ -128,7 +128,11 @@ function toInterestScoreInput(bill: BillWithContent): BillForInterestScore {
 /**
  * 会期の議案一覧から「🔥この会期のハイライト」に出す議案を、上位 `count` 件まで選ぶ純粋関数。
  *
- * 対象にするのは次のどちらかに当たる議案で、該当が無い会期ではハイライトなし（空配列）を返す。
+ * 運営が「注目の議案」に選んだ議案があれば先頭に置く。点数だけで選ぶと、否決などの
+ * 異例の議決が多い会期で議会内の決議ばかりが並び、暮らしに関わる議案が出なくなるため
+ * （実例: 令和8年12月定例会）。
+ *
+ * 残りの枠の対象にするのは次のどちらかに当たる議案で、該当が無い会期ではハイライトなし（空配列）を返す。
  * - 否決・不認定・継続審議など異例の議決があった議案（トップページのタグ別セクションの
  *   自動昇格と同じ isControversialStatus。会期のページなので90日の期限は付けない）。
  *   本会議でまだ議決されていない議案（会期中）は、status_note に委員会の結論が書かれていても数えない
@@ -152,16 +156,20 @@ export function pickSessionHighlights(
   });
 
   const eligible = scored.filter(
-    ({ isControversial, score }) => isControversial || score > MIN_NOTABLE_SCORE
+    ({ bill, isControversial, score }) =>
+      bill.is_featured || isControversial || score > MIN_NOTABLE_SCORE
   );
 
-  return sortByInterestKey(eligible, ({ bill, score }) => ({
+  const sorted = sortByInterestKey(eligible, ({ bill, score }) => ({
     score,
     submittedDate: bill.submitted_date,
     id: bill.id,
-  }))
-    .slice(0, count)
-    .map(({ bill }) => bill);
+  })).map(({ bill }) => bill);
+
+  return [
+    ...sorted.filter((bill) => bill.is_featured),
+    ...sorted.filter((bill) => !bill.is_featured),
+  ].slice(0, count);
 }
 
 // ============================================================

@@ -19,6 +19,10 @@ export const primaryLinks: FooterLink[] = [
     href: routes.home(),
   },
   {
+    label: "いま話題のこと",
+    href: routes.issues(),
+  },
+  {
     label: "議案を検索",
     href: routes.search(),
   },

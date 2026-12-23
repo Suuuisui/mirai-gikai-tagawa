@@ -41,6 +41,7 @@ import { BATCH_E_OVERRIDES } from "./bill-descriptions-batch-e";
 import { BATCH_F_OVERRIDES } from "./bill-descriptions-batch-f";
 import { BATCH_G_OVERRIDES } from "./bill-descriptions-batch-g";
 import { BATCH_H_OVERRIDES } from "./bill-descriptions-batch-h";
+import { BATCH_I_OVERRIDES } from "./bill-descriptions-batch-i";
 import { FEATURED_BILLS } from "./featured-bills-data";
 import { MEMBER_VOTES } from "./member-votes-data";
 import { BILL_SPONSORS } from "./bill-sponsors-data";
@@ -72,6 +73,8 @@ const ALL_BILL_DESCRIPTIONS = {
   ...BATCH_F_OVERRIDES,
   ...BATCH_G_OVERRIDES,
   ...BATCH_H_OVERRIDES,
+  // batch-i: 令和8年11月臨時会・12月定例会
+  ...BATCH_I_OVERRIDES,
 };
 
 const CSV_DATA_DIR = path.join(import.meta.dirname, "../csv/data");

@@ -7,7 +7,9 @@ import { getCommitteeMeetingPetitionRefs } from "@/features/committees/server/lo
 import { PROFILE_FULL_NAME_BY_FAMILY } from "@/features/general-questions/server/loaders/get-general-questions";
 import type { MemberLinkContext } from "@/features/general-questions/shared/utils/question-links";
 import { getMemberNameSet } from "@/features/members/server/loaders/get-member-vote-data";
+import { PETITION_BROADCAST_RESULTS } from "../../shared/data/petition-broadcast-results";
 import { PETITIONS } from "../../shared/data/petitions-data";
+import { applyBroadcastResults } from "../../shared/utils/apply-broadcast-results";
 import {
   matchPetitionMeetings,
   type PetitionMeetingMatch,
@@ -19,9 +21,15 @@ export interface PetitionLinkContext extends MemberLinkContext {
   committeeNames: ReadonlySet<string>;
 }
 
-/** 請願・陳情の全記録（公式サイトから生成した静的データ、上程日の新しい順） */
+/** 公式ページの記録に、まだ載っていない本会議の結果（中継で確認したもの）を重ねた一覧 */
+const PETITION_RECORDS = applyBroadcastResults(
+  PETITIONS,
+  PETITION_BROADCAST_RESULTS
+);
+
+/** 請願・陳情の全記録（上程日の新しい順） */
 export function getAllPetitions(): readonly PetitionRecord[] {
-  return PETITIONS;
+  return PETITION_RECORDS;
 }
 
 /** 元データはキャッシュ済みだが、1ページ内で複数回呼ばれるため React cache() で重複を省く */
@@ -49,7 +57,7 @@ export const getPetitionMeetingMatches = cache(
   async (): Promise<ReadonlyMap<string, PetitionMeetingMatch[]>> => {
     const refs = await getCommitteeMeetingPetitionRefs();
     return new Map(
-      PETITIONS.map((record) => [
+      PETITION_RECORDS.map((record) => [
         record.id,
         matchPetitionMeetings(record, refs),
       ])

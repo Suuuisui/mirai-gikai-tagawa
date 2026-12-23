@@ -64,6 +64,8 @@ export const routes = {
 
   // ── 一般質問・請願陳情 ────────────────────────────
   questions: () => "/questions" as const,
+  /** いま話題のこと（論点ごとの状況と経緯） */
+  issues: () => "/issues" as const,
   /** 定例会1回分の一般質問（sessionKey は diet_sessions.slug と同じ形式） */
   questionSession: (sessionKey: string) => `/questions/${sessionKey}` as const,
   petitions: () => "/petitions" as const,

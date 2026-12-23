@@ -3,6 +3,8 @@ import "server-only";
 import type { GeneralQuestionRecord } from "@mirai-gikai/shared/council/types";
 import { cache } from "react";
 import { getCommitteeMeetingListItems } from "@/features/committees/server/loaders/get-committee-meeting-list-items";
+import { getCommitteeMeetingPetitionRefs } from "@/features/committees/server/loaders/get-committee-meeting-petition-refs";
+import type { CommitteeMeetingSourceType } from "@/features/committees/shared/types";
 import { getAllDietSessions } from "@/features/diet-sessions/server/loaders/get-all-diet-sessions";
 import { getMemberNameSet } from "@/features/members/server/loaders/get-member-vote-data";
 import { MEMBER_PROFILES } from "@/features/members/shared/data/member-profiles";
@@ -12,6 +14,10 @@ import {
   type QuestionSessionGroup,
   selectQuestionsForSession,
 } from "../../shared/utils/group-questions";
+import {
+  answerKey,
+  groupAnswersByMember,
+} from "../../shared/utils/question-answers";
 import type { MemberLinkContext } from "../../shared/utils/question-links";
 
 /** 本会議の一般質問を日ごとに1件で記録している委員会記録の委員会名 */
@@ -27,6 +33,13 @@ export interface QuestionLinkContext extends MemberLinkContext {
   sessionIdByKey: ReadonlyMap<string, string>;
   /** 質問日 → その日の本会議（一般質問）の記録ID */
   answerRecordIdByDate: ReadonlyMap<string, string>;
+  /** 質問日と議員（answerKey） → その議員の質問と答弁の要点 */
+  answersByKey: ReadonlyMap<string, QuestionAnswers>;
+}
+
+export interface QuestionAnswers {
+  points: readonly string[];
+  sourceType: CommitteeMeetingSourceType;
 }
 
 /** 一般質問の全記録（公式サイトから生成した静的データ） */
@@ -62,10 +75,11 @@ export const PROFILE_FULL_NAME_BY_FAMILY: ReadonlyMap<string, string> = new Map(
  */
 export const getQuestionLinkContext = cache(
   async (): Promise<QuestionLinkContext> => {
-    const [sessions, memberNames, meetings] = await Promise.all([
+    const [sessions, memberNames, meetings, meetingPoints] = await Promise.all([
       getAllDietSessions(),
       getMemberNameSet(),
       getCommitteeMeetingListItems(),
+      getCommitteeMeetingPetitionRefs(),
     ]);
     return {
       sessionIdByKey: new Map(
@@ -81,6 +95,21 @@ export const getQuestionLinkContext = cache(
             (meeting) => meeting.committee_name === QUESTION_DAY_RECORD_NAME
           )
           .map((meeting) => [meeting.meeting_date, meeting.id])
+      ),
+      answersByKey: new Map(
+        meetingPoints
+          .filter(
+            (meeting) => meeting.committee_name === QUESTION_DAY_RECORD_NAME
+          )
+          .flatMap((meeting) =>
+            [...groupAnswersByMember(meeting.key_points)].map(
+              ([memberName, points]) =>
+                [
+                  answerKey(meeting.meeting_date, memberName),
+                  { points, sourceType: meeting.source_type },
+                ] as const
+            )
+          )
       ),
     };
   }

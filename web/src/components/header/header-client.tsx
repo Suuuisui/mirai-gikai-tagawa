@@ -5,6 +5,7 @@ import {
   ClipboardList,
   Landmark,
   MessageSquareText,
+  Newspaper,
   ScrollText,
   Search,
   UserCheck,
@@ -31,15 +32,16 @@ type NavLinkItem = {
 // lg以上（デスクトップ）: ロゴ右側に主要ページへのテキストリンクを並べる
 // （「みらい議会とは」「選挙の投票率」はハンバーガーメニューとフッターに残し、幅を空けている）
 const DESKTOP_NAV_LINKS: NavLinkItem[] = [
+  { label: "いま話題のこと", href: routes.issues(), icon: Newspaper },
   { label: "議案を検索", href: routes.search(), icon: Search },
   {
-    label: "議会ごとのまとめ",
+    label: "議会まとめ",
     href: routes.sessionArchive(),
     icon: Landmark,
   },
   { label: "一般質問", href: routes.questions(), icon: MessageSquareText },
   {
-    label: "議員・提出者から見る",
+    label: "議員",
     href: routes.memberArchive(),
     icon: Users,
   },
@@ -50,6 +52,7 @@ const DESKTOP_NAV_LINKS: NavLinkItem[] = [
 
 // lg未満（モバイル）: ヘッダー2段目の横スクロールクイックナビ
 const MOBILE_QUICK_LINKS: NavLinkItem[] = [
+  { label: "いま話題のこと", href: routes.issues(), icon: Newspaper },
   { label: "議会まとめ", href: routes.sessionArchive(), icon: Landmark },
   { label: "一般質問", href: routes.questions(), icon: MessageSquareText },
   { label: "新市長の動き", href: routes.mayor(), icon: UserCheck },

@@ -1,1 +1,177 @@
-[]
+[
+  {
+    "key": "r8-8-teirei",
+    "name": "令和8年（第8回）12月定例会",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-18",
+    "sourceUrl": "https://www.joho.tagawa.fukuoka.jp/kiji00312120/index.html",
+    "bills": [
+      {
+        "billNumberLabel": "議案第69号",
+        "title": "令和8年度田川市一般会計補正予算",
+        "proposer": "mayor",
+        "resultLabel": "原案可決",
+        "resultSource": "broadcast",
+        "resolvedDate": "2026-12-18",
+        "explanationMaterialUrls": [
+          {
+            "label": "議案第69〜71号（令和8年度田川市一般会計補正予算等）",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312120/3_12120_56994_up_ikwngjuq.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第70号",
+        "title": "令和8年度田川市国民健康保険特別会計補正予算",
+        "proposer": "mayor",
+        "resultLabel": "原案可決",
+        "resultSource": "broadcast",
+        "resolvedDate": "2026-12-18",
+        "explanationMaterialUrls": [
+          {
+            "label": "議案第69〜71号（令和8年度田川市一般会計補正予算等）",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312120/3_12120_56994_up_ikwngjuq.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第71号",
+        "title": "令和8年度田川市急患医療特別会計補正予算",
+        "proposer": "mayor",
+        "resultLabel": "原案可決",
+        "resultSource": "broadcast",
+        "resolvedDate": "2026-12-18",
+        "explanationMaterialUrls": [
+          {
+            "label": "議案第69〜71号（令和8年度田川市一般会計補正予算等）",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312120/3_12120_56994_up_ikwngjuq.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第74号",
+        "title": "田川市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び田川市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+        "proposer": "mayor",
+        "resultLabel": "原案可決",
+        "resultSource": "broadcast",
+        "resolvedDate": "2026-12-18",
+        "explanationMaterialUrls": [
+          {
+            "label": "議案第74号",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312120/3_12120_56989_up_xsqgbjt6.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第75号",
+        "title": "田川市市営住宅管理条例及び田川市汚水処理施設条例の一部改正について",
+        "proposer": "mayor",
+        "resultLabel": "原案可決",
+        "resultSource": "broadcast",
+        "resolvedDate": "2026-12-18",
+        "explanationMaterialUrls": [
+          {
+            "label": "議案第75号",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312120/3_12120_56993_up_1mosx3k1.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第76号",
+        "title": "指定管理者の指定期間の延長について",
+        "proposer": "mayor",
+        "resultLabel": "原案可決",
+        "resultSource": "broadcast",
+        "resolvedDate": "2026-12-18",
+        "explanationMaterialUrls": [
+          {
+            "label": "議案第76号",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312120/3_12120_56995_up_2v2zwkb0.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第77号",
+        "title": "指定管理者の指定について（体育施設・合宿施設）",
+        "proposer": "mayor",
+        "resultLabel": "原案可決",
+        "resultSource": "broadcast",
+        "resolvedDate": "2026-12-18",
+        "explanationMaterialUrls": [
+          {
+            "label": "議案第77号",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312120/3_12120_56996_up_4esjb30q.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第78号",
+        "title": "指定管理者の指定について（市民プール）",
+        "proposer": "mayor",
+        "resultLabel": "原案可決",
+        "resultSource": "broadcast",
+        "resolvedDate": "2026-12-18",
+        "explanationMaterialUrls": [
+          {
+            "label": "議案第78号",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312120/3_12120_57002_up_xn8nkcr3.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第79号",
+        "title": "田川市固定資産評価員の選任について",
+        "proposer": "mayor",
+        "resultLabel": "同意",
+        "resultSource": "broadcast",
+        "resolvedDate": "2026-12-18",
+        "explanationMaterialUrls": [
+          {
+            "label": "議案第79号",
+            "url": "https://www.joho.tagawa.fukuoka.jp/kiji00312120/3_12120_57150_up_tzh42htm.pdf"
+          }
+        ]
+      },
+      {
+        "billNumberLabel": "議案第6号",
+        "title": "田川市議会の個人情報の保護に関する条例の一部改正について",
+        "proposer": "committee",
+        "resultLabel": "原案可決",
+        "resultSource": "broadcast",
+        "resolvedDate": "2026-12-18"
+      },
+      {
+        "billNumberLabel": "議員提出議案第66号",
+        "title": "陸田孝則議員に対する懲罰について",
+        "proposer": "member",
+        "resultLabel": "継続審査",
+        "resultSource": "broadcast",
+        "resolvedDate": "2026-12-18"
+      },
+      {
+        "billNumberLabel": "議員提出議案第67号",
+        "title": "田川市議会議長不信任決議について",
+        "proposer": "member",
+        "resultLabel": "原案可決",
+        "resultSource": "broadcast",
+        "resolvedDate": "2026-12-18"
+      },
+      {
+        "billNumberLabel": "議員提出議案第68号",
+        "title": "田川市議会副議長不信任決議について",
+        "proposer": "member",
+        "resultLabel": "否決",
+        "resultSource": "broadcast",
+        "resolvedDate": "2026-12-18"
+      },
+      {
+        "billNumberLabel": "議員提出議案第69号",
+        "title": "陸田孝則議員の名誉回復に関する決議について",
+        "proposer": "member",
+        "resultLabel": "否決",
+        "resultSource": "broadcast",
+        "resolvedDate": "2026-12-18"
+      }
+    ]
+  }
+]

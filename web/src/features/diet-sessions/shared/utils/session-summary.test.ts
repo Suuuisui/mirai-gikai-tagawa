@@ -248,12 +248,20 @@ describe("pickSessionHighlights", () => {
     expect(pickSessionHighlights(bills, 3)).toEqual([]);
   });
 
-  it("is_featuredのみで他に根拠がない議案は、countの余裕があっても閾値未満なら含めない", () => {
+  it("運営が注目に選んだ議案は、否決された議案より先に置く", () => {
     const bills = [
+      makeBillWithContent({
+        id: "rejected",
+        status: "rejected",
+        status_note: "否決",
+      }),
       makeBillWithContent({ id: "featured-only", is_featured: true }),
     ];
 
-    expect(pickSessionHighlights(bills, 5)).toEqual([]);
+    expect(pickSessionHighlights(bills, 5).map((bill) => bill.id)).toEqual([
+      "featured-only",
+      "rejected",
+    ]);
   });
 
   it("countが0件なら対象の議案があっても空配列を返す", () => {
